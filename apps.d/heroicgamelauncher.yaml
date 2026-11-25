@@ -6,6 +6,7 @@ desktop:
 source:
   type: github-release
   repo: Heroic-Games-Launcher/HeroicGamesLauncher
+asset: 'Heroic-*-linux-x86_64.AppImage'
 install:
   type: file
   dest: ${APPIMAGEDIR}/HeroicGameLauncher.AppImage
