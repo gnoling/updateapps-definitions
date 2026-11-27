@@ -1,0 +1,22 @@
+name: Ultimate Mortal Kombat 3
+description: Native PC port of Ultimate Mortal Kombat 3, decompiled from the iOS release
+category: ports
+notes: |
+  The release is UMK3-Launcher (Electron), which builds the game into its own folder from
+  your own iOS .ipa (v1.2.59) and updates itself; extract overlays, so the built game
+  (res/, umk3-game), umk3.ini, mods/, logs/ and saves stay. Every release so far is a
+  prerelease (beta). The release's install-shortcut.sh writes umk3-launcher.desktop; skip
+  it if you have a launcher already.
+desktop:
+  generic_name: Ultimate Mortal Kombat 3 Port
+  keywords: [mortal kombat, umk3, mk3, fighting, midway, ios, decomp, port]
+  wm_class: umk3-launcher
+source:
+  type: github-release
+  repo: MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled
+asset: '*-linux-x64.tar.gz'
+install:
+  type: extract
+  dest: ${APPDIR}/umk3
+  strip: 1
+  executables: [UMK3-Launcher]

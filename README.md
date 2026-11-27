@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-137 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+138 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -141,6 +141,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Super Mario Sunshine](apps.d/supermariosunshine.yaml) | Native PC port of Super Mario Sunshine | [chasem-dev/sms-launcher](https://github.com/chasem-dev/sms-launcher) |
 | [The Legend of Zelda: The Minish Cap](apps.d/minishcap.yaml) | PC port of The Legend of Zelda: The Minish Cap | [999sian/tmc](https://github.com/999sian/tmc) |
 | [TRX (Tomb Raider I-III)](apps.d/trx.yaml) | Open-source reimplementation and enhancement of Tomb Raider I-III and their expansions (unified TRX engine) | [LostArtefacts/TRX](https://github.com/LostArtefacts/TRX) |
+| [Ultimate Mortal Kombat 3](apps.d/umk3.yaml) | Native PC port of Ultimate Mortal Kombat 3, decompiled from the iOS release | [MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) |
 | [Unleashed Recompiled](apps.d/unleashedrecomp.yaml) | PC port of the Xbox 360 Sonic Unleashed via static recompilation | [hedge-dev/UnleashedRecomp](https://github.com/hedge-dev/UnleashedRecomp) |
 | [vkQuake](apps.d/vkquake.yaml) | Vulkan-rendered Quake source port (QuakeSpasm-based) | [Novum/vkQuake](https://github.com/Novum/vkQuake) |
 | [Woof!](apps.d/woof.yaml) | Vanilla-feel Doom source port with modern conveniences | [fabiangreffrath/woof](https://github.com/fabiangreffrath/woof) |
