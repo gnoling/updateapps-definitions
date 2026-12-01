@@ -14,6 +14,7 @@ desktop:
 source:
   type: github-release
   repo: MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled
+  skip_unmatched: true   # v1.0.0 to v1.0.5 (2026-11-29) have no files attached
 asset: '*-linux-x64.tar.gz'
 install:
   type: extract
