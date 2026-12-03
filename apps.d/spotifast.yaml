@@ -1,0 +1,15 @@
+name: Spotifast
+description: Native Spotify client with local playback and Spotify Connect
+category: tools
+homepage: https://spotifast.rocks/
+desktop:
+  generic_name: Music Player
+  categories: AudioVideo;Audio;
+  keywords: [spotify, music, player, streaming]
+source:
+  type: github-release
+  repo: crmne/spotifast
+asset: 'spotifast-*-x86_64.AppImage'
+install:
+  type: file
+  dest: ${APPIMAGEDIR}/Spotifast.AppImage
