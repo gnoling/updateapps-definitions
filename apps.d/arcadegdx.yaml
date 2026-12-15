@@ -1,0 +1,12 @@
+name: Arcade GDX
+description: Runs Mario Kart Arcade GP DX on Linux with an emulated cabinet and offline cards
+category: ports
+source:
+  type: github-release
+  repo: MrPinguimBr/Arcade-GDX
+  channel: stable
+  version_from: tag
+asset: '*-Linux-x64.AppImage'
+install:
+  type: file
+  dest: ${APPDIR}/arcadegdx/ArcadeGDX.AppImage

@@ -1,0 +1,12 @@
+name: SharpEmu
+description: PlayStation 5 emulator
+category: emulators
+source:
+  type: github-release
+  repo: sharpemu/sharpemu
+  channel: stable
+asset: '*-linux-x64.tar.gz'
+install:
+  type: extract
+  dest: ${APPDIR}/sharpemu
+  executables: [SharpEmu]

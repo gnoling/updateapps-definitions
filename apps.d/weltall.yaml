@@ -1,0 +1,15 @@
+name: Weltall
+description: Unreal Engine port of Xenogears with modern features
+category: ports
+notes: |
+  The Linux zip was Weltall-<v>-Linux.zip up to 1.0.4 and -Linux-x64.zip since 1.0.5.
+source:
+  type: github-release
+  repo: Roman215/Weltall
+  channel: stable
+  version_from: tag
+asset: '*-Linux*.zip'
+install:
+  type: extract
+  dest: ${APPDIR}/weltall
+  executables: [Weltall.sh, Weltall/Binaries/Linux/Weltall-Linux-Shipping]

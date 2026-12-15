@@ -1,0 +1,18 @@
+name: Earthworm Jim HD Recompiled
+description: Native PC port of the Xbox Live Arcade Earthworm Jim HD via static recompilation
+category: ports
+notes: |
+  Each release is published twice, as v<x> and packages-v<x>, with the same files; v<x> is
+  the newer of the pair.
+desktop:
+  generic_name: Xbox 360 Game Recompilation
+  keywords: [earthworm, jim, recomp, recompilation, xbox, '360', platformer]
+source:
+  type: github-release
+  repo: TekRantGaming/earthworm-jim-hd-recompiled
+  channel: stable
+  version_from: tag
+asset: '*-linux-x86_64.AppImage'
+install:
+  type: file
+  dest: ${APPDIR}/earthwormjimhd/EarthwormJimHD.AppImage

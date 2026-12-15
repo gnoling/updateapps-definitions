@@ -1,0 +1,21 @@
+name: PicoDrive
+description: Sega Mega Drive, Mega-CD and 32X emulator
+category: emulators
+notes: |
+  Built from source: the only release is 1.93 (2019) and CI uploads no Linux binary. This is
+  the SDL 1.2 frontend CI builds (sdl12-compat on current Ubuntu); it reads skin/ and
+  game_def.cfg from the working directory, so launch it from the app folder.
+source:
+  type: git
+  url: https://github.com/notaz/picodrive
+  submodules: true
+install:
+  type: build
+  dest: ${APPDIR}/picodrive
+  steps:
+    - ./configure
+    - make -j"$JOBS"
+  artifacts: [picodrive, platform/linux/skin, platform/game_def.cfg, COPYING, README.md]
+  needs:
+    commands: [make, cc]
+    apt: [build-essential, libsdl1.2-dev, libasound2-dev, libpng-dev, zlib1g-dev]

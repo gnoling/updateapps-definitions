@@ -1,0 +1,17 @@
+name: Skate 3 Recomp
+description: Native PC port of Skate 3 via static recompilation
+category: ports
+desktop:
+  generic_name: Xbox 360 Game Recompilation
+  keywords: [skate, skateboarding, recomp, recompilation, xbox, '360', ea]
+source:
+  type: github-release
+  repo: mchughalex/skate3recomp
+  channel: stable
+  version_from: tag
+asset: Skate3Recomp-Linux.zip
+install:
+  type: extract
+  dest: ${APPDIR}/skate3recomp
+  strip: 1
+  executables: [skate3, steamdeck/steam-skate3.sh]

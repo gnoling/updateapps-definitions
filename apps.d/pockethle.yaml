@@ -1,0 +1,13 @@
+name: PocketHLE
+description: High-level Windows Mobile, Pocket PC and Gizmondo emulator
+category: emulators
+source:
+  type: github-release
+  repo: j92580498-max/PocketHLE
+  channel: stable
+asset: PocketHLE-linux-x86_64.tar.gz
+install:
+  type: extract
+  dest: ${APPDIR}/pockethle
+  strip: 1
+  executables: [pockethle-gui, pockethle]

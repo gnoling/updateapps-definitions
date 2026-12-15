@@ -1,0 +1,15 @@
+name: KytyPS5
+description: PlayStation 5 translation layer
+category: emulators
+notes: |
+  Tagged KytyPS5-<date>-<sha>, often several a day. The tarball has no top folder. It ships
+  its own kyty_updater; updateapps does the same job, so leave that one alone.
+source:
+  type: github-release
+  repo: KytyPS5/KytyPS5
+  channel: stable
+asset: '*-Linux-x86_64.tar.gz'
+install:
+  type: extract
+  dest: ${APPDIR}/kytyps5
+  executables: [kyty_emulator, kyty_launcher, kyty_updater]

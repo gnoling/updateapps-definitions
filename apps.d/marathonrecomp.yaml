@@ -1,0 +1,15 @@
+name: Marathon Recompiled
+description: PC port of the Xbox 360 Sonic the Hedgehog (2006) via static recompilation
+category: ports
+notes: |
+  Upstream's Linux build is a zip holding a .flatpak bundle, hence nested, like
+  unleashedrecomp. It needs the org.freedesktop.Platform 25.08 runtime.
+source:
+  type: github-release
+  repo: sonicnext-dev/MarathonRecomp
+  channel: stable
+asset: MarathonRecomp-Flatpak-x86_64.zip
+install:
+  type: flatpak
+  nested: true
+  package: io.github.sonicnext_dev.marathonrecomp

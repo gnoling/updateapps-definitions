@@ -1,0 +1,19 @@
+name: OpenGP
+description: Native PC port of Mario Kart Arcade GP and GP 2 via static recompilation
+category: ports
+notes: |
+  Disc images go in ISO/; extraction only overwrites its README there.
+desktop:
+  generic_name: Triforce Game Recompilation
+  keywords: [mario, kart, arcade, gp, recomp, recompilation, triforce, namco]
+source:
+  type: github-release
+  repo: OpenGP-dev/OpenGP
+  channel: stable
+  version_from: tag
+asset: '*-linux-x64.tar.gz'
+install:
+  type: extract
+  dest: ${APPDIR}/opengp
+  strip: 1
+  executables: [OpenGP, opengp-cli]

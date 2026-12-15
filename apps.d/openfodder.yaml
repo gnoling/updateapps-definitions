@@ -1,0 +1,20 @@
+name: Open Fodder
+description: Open-source reimplementation of Cannon Fodder
+category: ports
+enabled: false
+notes: |
+  Releases ship only a Windows installer, so this follows the Linux CI build of master. The
+  artifact zip holds another zip, hence nested. Game data goes in Data/ beside the binary.
+  Off by default: the build links SDL3 and SDL3_mixer, which Ubuntu 24.04
+  doesn't package; install them first.
+source:
+  type: github-actions
+  repo: OpenFodder/openfodder
+  workflow: linux-build
+  branch: master
+  artifact: OpenFodder-linux-latest
+install:
+  type: extract
+  nested: true
+  dest: ${APPDIR}/openfodder
+  executables: [openfodder]

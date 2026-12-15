@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-139 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+150 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -56,6 +56,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Hades](apps.d/hades.yaml) | Highly accurate Game Boy Advance emulator | [hades-emu/Hades](https://github.com/hades-emu/Hades) |
 | [Hypseus Singe](apps.d/hypseus.yaml) | Multiple Arcade Laserdisc Emulator (Dragon's Lair, Space Ace, Singe games) | [DirtBagXon/hypseus-singe](https://github.com/DirtBagXon/hypseus-singe) |
 | [jgenesis](apps.d/jgenesis.yaml) | Multi-system emulator for Sega Genesis, Master System, SNES, NES, Game Boy and more | [jsgroth/jgenesis](https://github.com/jsgroth/jgenesis) |
+| [KytyPS5](apps.d/kytyps5.yaml) | PlayStation 5 translation layer | [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) |
 | [Lime3DS](apps.d/lime3ds.yaml) *(disabled)* | Nintendo 3DS emulator (Citra fork) | [Lime3DS/lime3ds-archive](https://github.com/Lime3DS/lime3ds-archive) |
 | [Mandarine](apps.d/mandarine3ds.yaml) *(disabled)* | Nintendo 3DS emulator (fork of Citra) | [mandarine3ds/mandarine](https://github.com/mandarine3ds/mandarine) |
 | [melonDS](apps.d/melonds.yaml) | A fast and accurate Nintendo DS emulator | [melonDS-emu/melonDS](https://github.com/melonDS-emu/melonDS) |
@@ -64,6 +65,8 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [NanoBoyAdvance](apps.d/nanoboyadvance.yaml) *(disabled)* | Cycle-accurate Game Boy Advance emulator | [nba-emu/NanoBoyAdvance](https://github.com/nba-emu/NanoBoyAdvance) |
 | [Obentou](apps.d/obentou.yaml) | NEC PC Engine / TurboGrafx-16 emulator | [yughias/Obentou](https://github.com/yughias/Obentou) |
 | [PCSX2](apps.d/pcsx2.yaml) | Sony PlayStation 2 Emulator | [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) |
+| [PicoDrive](apps.d/picodrive.yaml) | Sega Mega Drive, Mega-CD and 32X emulator | [notaz/picodrive](https://github.com/notaz/picodrive) |
+| [PocketHLE](apps.d/pockethle.yaml) | High-level Windows Mobile, Pocket PC and Gizmondo emulator | [j92580498-max/PocketHLE](https://github.com/j92580498-max/PocketHLE) |
 | [PPSSPP](apps.d/ppsspp.yaml) | Sony PlayStation Portable (PSP) Emulator | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp) |
 | [puNES](apps.d/punes.yaml) | Nintendo Entertainment System Emulator | [punesemu/puNES](https://github.com/punesemu/puNES) |
 | [RMG](apps.d/rmg.yaml) | Rosalie's Mupen GUI - Nintendo 64 emulator frontend | [Rosalie241/RMG](https://github.com/Rosalie241/RMG) |
@@ -72,6 +75,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Ryujinx](apps.d/ryujinx.yaml) *(disabled)* | Nintendo Switch emulator | [Ryubing/Ryujinx](https://github.com/Ryubing/Ryujinx) |
 | [shadPS4 Qt Launcher](apps.d/shadps4qtlauncher.yaml) | Qt launcher for the shadPS4 PlayStation 4 emulator | [shadps4-emu/shadps4-qtlauncher](https://github.com/shadps4-emu/shadps4-qtlauncher) |
 | [shadPS4](apps.d/shadps4.yaml) | Sony PlayStation 4 emulator | [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) |
+| [SharpEmu](apps.d/sharpemu.yaml) | PlayStation 5 emulator | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) |
 | [SheepShaver](apps.d/sheepshaver.yaml) | PowerPC Macintosh emulator for running classic Mac OS | [Korkman/macemu-appimage-builder](https://github.com/Korkman/macemu-appimage-builder) |
 | [SkyEmu](apps.d/skyemu.yaml) | Game Boy, Game Boy Advance, and Nintendo DS emulator | [skylersaleh/SkyEmu](https://github.com/skylersaleh/SkyEmu) |
 | [Snes9x (AppImage)](apps.d/snes9x-appimage.yaml) *(disabled)* | Super Nintendo Entertainment System Emulator | [snes9xgit/snes9x](https://github.com/snes9xgit/snes9x) |
@@ -90,6 +94,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | Definition | Description | Upstream |
 |---|---|---|
 | [2 Ship 2 Harkinian](apps.d/2ship2harkinian.yaml) | Native PC port of The Legend of Zelda: Majora's Mask | [HarbourMasters/2ship2harkinian](https://github.com/HarbourMasters/2ship2harkinian) |
+| [Arcade GDX](apps.d/arcadegdx.yaml) | Runs Mario Kart Arcade GP DX on Linux with an emulated cabinet and offline cards | [MrPinguimBr/Arcade-GDX](https://github.com/MrPinguimBr/Arcade-GDX) |
 | [Augustus](apps.d/augustus.yaml) | Enhanced open-source re-implementation of Caesar III | [Keriew/augustus](https://github.com/Keriew/augustus) |
 | [Banjo-Kazooie: Recompiled](apps.d/banjorecompiled.yaml) | PC port of Banjo-Kazooie via N64 static recompilation | [BanjoRecomp/BanjoRecomp](https://github.com/BanjoRecomp/BanjoRecomp) |
 | [Bomberman 64: Recompiled](apps.d/bm64recompiled.yaml) | PC port of Bomberman 64 via N64 static recompilation | [RevoSucks/BM64Recomp](https://github.com/RevoSucks/BM64Recomp) |
@@ -103,6 +108,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [DSDA-Doom](apps.d/dsda-doom.yaml) | Doom source port focused on speedrunning, demos, and accurate replays | [kraflab/dsda-doom](https://github.com/kraflab/dsda-doom) |
 | [Duke Nukem: Zero Hour Recompiled](apps.d/dnzh.yaml) | PC port of Duke Nukem: Zero Hour via N64 static recompilation | [dnzh-overclocked.com](https://dnzh-overclocked.com/) |
 | [Dusk (Twilight Princess)](apps.d/dusk.yaml) | Open-source PC port of The Legend of Zelda: Twilight Princess | [TwilitRealm/dusk](https://github.com/TwilitRealm/dusk) |
+| [Earthworm Jim HD Recompiled](apps.d/earthwormjimhd.yaml) | Native PC port of the Xbox Live Arcade Earthworm Jim HD via static recompilation | [TekRantGaming/earthworm-jim-hd-recompiled](https://github.com/TekRantGaming/earthworm-jim-hd-recompiled) |
 | [Ghost Ship](apps.d/ghostship.yaml) | Native PC port of Super Mario 64 | [HarbourMasters/Ghostship](https://github.com/HarbourMasters/Ghostship) |
 | [Golden Balloon](apps.d/golden-balloon.yaml) | A native port of the 1997 Nintendo 64 kart racer, Diddy Kong Racing | [akratch/goldenballoon](https://github.com/akratch/goldenballoon) |
 | [Harvest Moon 64: Recompiled](apps.d/harvestmoon64.yaml) | PC port of Harvest Moon 64 via N64 static recompilation | [HarvestMoon64Recomp/HarvestMoon64Recomp](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp) |
@@ -112,9 +118,12 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Kirby's Return to Dream Land: Recompiled](apps.d/kirbywiirecomp.yaml) | PC port of Kirby's Return to Dream Land via Wii recompilation (ModernGekko) | [ExpansionPak/ModernGekko](https://github.com/ExpansionPak/ModernGekko) |
 | [Lighthouse (Banjo-Kazooie)](apps.d/lighthouse.yaml) | Harbour Masters native PC port of Banjo-Kazooie | [HarbourMasters/Lighthouse](https://github.com/HarbourMasters/Lighthouse) |
 | [Lost Odyssey Recomp](apps.d/lostodysseyrecomp.yaml) | Experimental native PC port of Lost Odyssey using static recompilation | [freefrank/LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp) |
+| [Marathon Recompiled](apps.d/marathonrecomp.yaml) | PC port of the Xbox 360 Sonic the Hedgehog (2006) via static recompilation | [sonicnext-dev/MarathonRecomp](https://github.com/sonicnext-dev/MarathonRecomp) |
 | [Mega Man 64: Recompiled](apps.d/megaman64recompiled.yaml) | PC port of Mega Man 64 via N64 static recompilation | [MegaMan64Recomp/MegaMan64Recompiled](https://github.com/MegaMan64Recomp/MegaMan64Recompiled) |
 | [Mystical Ninja Starring Goemon: Recompiled](apps.d/goemon64recompiled.yaml) | PC port of Mystical Ninja Starring Goemon via N64 static recompilation | [klorfmorf/Goemon64Recomp](https://github.com/klorfmorf/Goemon64Recomp) |
+| [Open Fodder](apps.d/openfodder.yaml) *(disabled)* | Open-source reimplementation of Cannon Fodder | [OpenFodder/openfodder](https://github.com/OpenFodder/openfodder) |
 | [OpenGOAL Launcher](apps.d/open-goal-launcher.yaml) | Launcher for OpenGOAL - the Jak and Daxter PC port project | [open-goal/launcher](https://github.com/open-goal/launcher) |
+| [OpenGP](apps.d/opengp.yaml) | Native PC port of Mario Kart Arcade GP and GP 2 via static recompilation | [OpenGP-dev/OpenGP](https://github.com/OpenGP-dev/OpenGP) |
 | [OpenMW](apps.d/openmw.yaml) | Open-source reimplementation of The Elder Scrolls III: Morrowind | [OpenMW/openmw](https://github.com/OpenMW/openmw) |
 | [OpenRA - Dune 2000](apps.d/openra-dune-2000.yaml) | Open-source remake of Dune 2000 using the OpenRA engine | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
 | [OpenRA - Red Alert](apps.d/openra-red-alert.yaml) | Open-source remake of Command & Conquer: Red Alert | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
@@ -130,6 +139,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [RuneScape Classic](apps.d/rsc-c.yaml) | RuneScape Classic client in C — self-contained, connects to community servers | [2003scape/rsc-c](https://github.com/2003scape/rsc-c) |
 | [Severed Chains](apps.d/severedchains.yaml) | The Legend of Dragoon decompiled to Java — put all four PS1 discs in severedchains/isos | [Legend-of-Dragoon-Modding/Severed-Chains](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) |
 | [Ship of Harkinian](apps.d/soh.yaml) | Native PC port of The Legend of Zelda: Ocarina of Time | [HarbourMasters/Shipwright](https://github.com/HarbourMasters/Shipwright) |
+| [Skate 3 Recomp](apps.d/skate3recomp.yaml) | Native PC port of Skate 3 via static recompilation | [mchughalex/skate3recomp](https://github.com/mchughalex/skate3recomp) |
 | [Snowboard Kids 2: Recompiled](apps.d/snowboardkids2.yaml) | PC port of Snowboard Kids 2 via N64 static recompilation | [cdlewis/snowboardkids2-recomp](https://github.com/cdlewis/snowboardkids2-recomp) |
 | [Sonic 1 & 2 (RSDKv4)](apps.d/rsdkv4.yaml) | Sonic the Hedgehog 1 & 2 (2013) decompilation — needs Data.rsdk from the mobile release | [RSDKModding/RSDKv4-Decompilation](https://github.com/RSDKModding/RSDKv4-Decompilation) |
 | [Sonic 3 A.I.R.](apps.d/sonic3air.yaml) | Sonic 3: Angel Island Revisited - enhanced PC port of Sonic 3 & Knuckles | [Eukaryot/sonic3air](https://github.com/Eukaryot/sonic3air) |
@@ -144,6 +154,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Ultimate Mortal Kombat 3](apps.d/umk3.yaml) | Native PC port of Ultimate Mortal Kombat 3, decompiled from the iOS release | [MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) |
 | [Unleashed Recompiled](apps.d/unleashedrecomp.yaml) | PC port of the Xbox 360 Sonic Unleashed via static recompilation | [hedge-dev/UnleashedRecomp](https://github.com/hedge-dev/UnleashedRecomp) |
 | [vkQuake](apps.d/vkquake.yaml) | Vulkan-rendered Quake source port (QuakeSpasm-based) | [Novum/vkQuake](https://github.com/Novum/vkQuake) |
+| [Weltall](apps.d/weltall.yaml) | Unreal Engine port of Xenogears with modern features | [Roman215/Weltall](https://github.com/Roman215/Weltall) |
 | [Woof!](apps.d/woof.yaml) | Vanilla-feel Doom source port with modern conveniences | [fabiangreffrath/woof](https://github.com/fabiangreffrath/woof) |
 | [Zelda 64: Recompiled](apps.d/zelda64recompiled.yaml) | PC port of The Legend of Zelda: Majora's Mask via N64 recompilation | [Zelda64Recomp/Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) |
 | [Zelda: Link's Awakening DX HD](apps.d/ladxhd.yaml) | Fan-made HD remake of The Legend of Zelda: Link's Awakening DX | [bighead.0/ladxhd_updated](https://gitlab.com/bighead.0/ladxhd_updated) |
