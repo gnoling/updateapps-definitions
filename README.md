@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-150 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+151 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -153,6 +153,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [TRX (Tomb Raider I-III)](apps.d/trx.yaml) | Open-source reimplementation and enhancement of Tomb Raider I-III and their expansions (unified TRX engine) | [LostArtefacts/TRX](https://github.com/LostArtefacts/TRX) |
 | [Ultimate Mortal Kombat 3](apps.d/umk3.yaml) | Native PC port of Ultimate Mortal Kombat 3, decompiled from the iOS release | [MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) |
 | [Unleashed Recompiled](apps.d/unleashedrecomp.yaml) | PC port of the Xbox 360 Sonic Unleashed via static recompilation | [hedge-dev/UnleashedRecomp](https://github.com/hedge-dev/UnleashedRecomp) |
+| [Vagrant Story Reimagined](apps.d/vagrantstoryreimagined.yaml) | Fan remaster of Vagrant Story on the rood-boi native port (Windows build, run with Wine) | [HDRcade-TylerFreeman/vagrant-story-reimagined](https://github.com/HDRcade-TylerFreeman/vagrant-story-reimagined) |
 | [vkQuake](apps.d/vkquake.yaml) | Vulkan-rendered Quake source port (QuakeSpasm-based) | [Novum/vkQuake](https://github.com/Novum/vkQuake) |
 | [Weltall](apps.d/weltall.yaml) | Unreal Engine port of Xenogears with modern features | [Roman215/Weltall](https://github.com/Roman215/Weltall) |
 | [Woof!](apps.d/woof.yaml) | Vanilla-feel Doom source port with modern conveniences | [fabiangreffrath/woof](https://github.com/fabiangreffrath/woof) |

@@ -1,0 +1,21 @@
+name: Vagrant Story Reimagined
+description: Fan remaster of Vagrant Story on the rood-boi native port (Windows build, run with Wine)
+category: ports
+notes: |
+  Windows only: run vsr-launcher.exe with Wine. It needs your own USA disc image (BIN/CUE or
+  CHD), which it imports into the folder, then downloads the 12 GB texture pack and optional
+  voices there. Settings stay in pc/user and saves in pc/save; the zip has nothing in either.
+  The launcher updates itself from vs-reimagined-update.tar of the same release (the zip's
+  files without the top folder); both follow the same releases. No updateapps launcher: it
+  would start a Windows .exe.
+desktop: false
+source:
+  type: github-release
+  repo: HDRcade-TylerFreeman/vagrant-story-reimagined
+  channel: stable
+  version_from: tag
+asset: 'vs-reimagined-*-windows.zip'
+install:
+  type: extract
+  dest: ${APPDIR}/vagrantstoryreimagined
+  strip: 1
