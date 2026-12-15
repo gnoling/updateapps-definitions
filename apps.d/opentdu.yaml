@@ -5,6 +5,9 @@ notes: |
   Tag is nightly_<sha>, rebuilt most days.
   NOT standalone: an OVERLAY whose EURO/ must be merged into a real TDU install (assets
   auto-extract from TestDriveUnlimited.exe there). No desktop launcher until one exists.
+  Since late 2026 the client is OpenTDU (it was opentdu_unix_vulkan, last built against glibc
+  2.43) and the zip carries only it, the mod importer and opentdu_data/. Extraction never
+  deletes, so an older install keeps the old binaries beside it.
 source:
   type: github-release
   repo: opentestdriveunlimited/OpenTestDriveUnlimited
@@ -12,4 +15,4 @@ asset: 'opentdu_*_linux_vulkan.zip'
 install:
   type: extract
   dest: ${APPDIR}/opentdu
-  executables: [opentdu_unix_vulkan, opentdu_assetextractor_unix, opentdu_zcuncompressor_unix, opentdu_savedecryptor_unix]
+  executables: [OpenTDU, opentdu_modimporter_unix]
