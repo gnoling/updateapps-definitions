@@ -20,7 +20,7 @@ install:
   dest: ${APPDIR}/visualboyadvance-m
   steps:
     - sed -i 's/wxSP_ARROW_KEYS|wxTE_PROCESS_ENTER/wxSP_ARROW_KEYS/' src/wx/xrc/SpeedupConfig.xrc
-    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DENABLE_SDL=OFF -DBUILD_TESTING=OFF -DNR_EMBED_WEIGHTS=OFF
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DENABLE_SDL=OFF -DBUILD_TESTING=OFF -DNR_EMBED_WEIGHTS=ON
     - ninja -C build
   artifacts: [build/visualboyadvance-m]
   needs:
