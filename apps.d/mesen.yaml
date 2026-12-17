@@ -1,17 +1,21 @@
 name: Mesen
-description: High-accuracy NES/Famicom and SNES emulator
+description: High-accuracy multi-system emulator (NES, SNES, Game Boy, GBA, PC Engine, Master System, WonderSwan)
 category: emulators
-enabled: false
 notes: |
-  Archived upstream; its CI nightlies are gone. Disabled: a nightly, if installed, is newer
-  than this final release (2.1.1).
+  Mesen Community Edition (nesdev-org/MesenCE), which carries on SourMesen/Mesen2, archived
+  upstream. Follows the CI builds of master. It goes on using an existing ~/.config/Mesen2;
+  a new install keeps its settings and saves in ~/.config/MesenCE.
+setup: |
+  Cartridge games mostly need nothing. Famicom Disk System, PC Engine CD and Game Boy
+  Advance games need a BIOS; it asks the first time one is missing.
 source:
-  type: github-release
-  repo: SourMesen/Mesen2
-  channel: stable
-  version_from: tag
-asset: 'Mesen_*_Linux_x64.zip'
+  type: github-actions
+  repo: nesdev-org/MesenCE
+  workflow: Build Mesen
+  branch: master
+  event: push
+  artifact: 'Mesen (Linux x64 - AppImage)'
 install:
   type: extract-one
-  member: Mesen
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/Mesen.AppImage

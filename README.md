@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-151 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+152 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -60,7 +60,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Lime3DS](apps.d/lime3ds.yaml) *(disabled)* | Nintendo 3DS emulator (Citra fork) | [Lime3DS/lime3ds-archive](https://github.com/Lime3DS/lime3ds-archive) |
 | [Mandarine](apps.d/mandarine3ds.yaml) *(disabled)* | Nintendo 3DS emulator (fork of Citra) | [mandarine3ds/mandarine](https://github.com/mandarine3ds/mandarine) |
 | [melonDS](apps.d/melonds.yaml) | A fast and accurate Nintendo DS emulator | [melonDS-emu/melonDS](https://github.com/melonDS-emu/melonDS) |
-| [Mesen](apps.d/mesen.yaml) *(disabled)* | High-accuracy NES/Famicom and SNES emulator | [SourMesen/Mesen2](https://github.com/SourMesen/Mesen2) |
+| [Mesen](apps.d/mesen.yaml) | High-accuracy multi-system emulator (NES, SNES, Game Boy, GBA, PC Engine, Master System, WonderSwan) | [nesdev-org/MesenCE](https://github.com/nesdev-org/MesenCE) |
 | [mGBA](apps.d/mgba.yaml) | Game Boy Advance Emulator | [s3.amazonaws.com](https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-x64.appimage) |
 | [NanoBoyAdvance](apps.d/nanoboyadvance.yaml) *(disabled)* | Cycle-accurate Game Boy Advance emulator | [nba-emu/NanoBoyAdvance](https://github.com/nba-emu/NanoBoyAdvance) |
 | [Obentou](apps.d/obentou.yaml) | NEC PC Engine / TurboGrafx-16 emulator | [yughias/Obentou](https://github.com/yughias/Obentou) |
@@ -83,6 +83,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Supermodel](apps.d/supermodel.yaml) | Sega Model 3 arcade system emulator | [trzy/Supermodel](https://github.com/trzy/Supermodel) |
 | [SUPERZSNES](apps.d/superzsnes.yaml) | Modern Unity-based revival of the ZSNES Super Nintendo emulator | [www.zsnes.com](https://www.zsnes.com/) |
 | [Tanuki3DS](apps.d/tanuki3ds.yaml) | Nintendo 3DS Emulator | [burhanr13/Tanuki3DS](https://github.com/burhanr13/Tanuki3DS) |
+| [VisualBoyAdvance-M](apps.d/visualboyadvance-m.yaml) | Nintendo Game Boy, Game Boy Color and Game Boy Advance emulator | [visualboyadvance-m/visualboyadvance-m](https://github.com/visualboyadvance-m/visualboyadvance-m) |
 | [Vita3K](apps.d/vita3k.yaml) | PlayStation Vita Emulator | [Vita3K/Vita3K](https://github.com/Vita3K/Vita3K) |
 | [xemu](apps.d/xemu.yaml) | Original Microsoft Xbox game console emulator | [xemu-project/xemu](https://github.com/xemu-project/xemu) |
 | [Xenia Edge](apps.d/xenia-edge.yaml) | Xbox 360 emulator for Linux | [has207/xenia-edge](https://github.com/has207/xenia-edge) |
