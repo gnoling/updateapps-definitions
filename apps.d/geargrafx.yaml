@@ -1,6 +1,9 @@
 name: Geargrafx
 description: NEC PC Engine / TurboGrafx-16 / SuperGrafx emulator
 category: emulators
+setup: |
+  HuCard games need nothing. CD-ROM games need a BIOS: System Card 3.0 (MD5
+  38179df8f4ac870017db21ebcbf53114) is best.
 source:
   type: github-release
   repo: drhelius/Geargrafx

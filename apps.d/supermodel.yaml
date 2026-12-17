@@ -1,6 +1,9 @@
 name: Supermodel
 description: Sega Model 3 arcade system emulator
 category: emulators
+setup: |
+  Needs the ROM sets of the Model 3 games, named as in Config/Games.xml.
+  ${APPDIR}/supermodel/ROMs is there for them.
 source:
   type: github-release
   repo: trzy/Supermodel

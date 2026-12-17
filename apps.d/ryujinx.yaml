@@ -4,6 +4,8 @@ category: emulators
 enabled: false
 notes: |
   new home https://git.ryujinx.app/ryubing/ryujinx/-/releases
+setup: |
+  Needs prod.keys and the firmware, dumped from your own Switch.
 source:
   type: github-release
   repo: Ryubing/Ryujinx

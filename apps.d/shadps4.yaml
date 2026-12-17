@@ -1,6 +1,9 @@
 name: shadPS4
 description: Sony PlayStation 4 emulator
 category: emulators
+setup: |
+  Some games need firmware modules from your own PS4, in its sys_modules folder. Which
+  ones: https://github.com/shadps4-emu/shadPS4#firmware-files
 source:
   type: github-release
   repo: shadps4-emu/shadPS4

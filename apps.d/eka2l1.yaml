@@ -1,6 +1,9 @@
 name: EKA2L1
 description: Symbian OS / Nokia N-Gage emulator
 category: emulators
+setup: |
+  Needs the firmware of a Symbian phone or N-Gage, installed as a device, before it runs
+  anything.
 source:
   type: github-release
   repo: EKA2L1/EKA2L1

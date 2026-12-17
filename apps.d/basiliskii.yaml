@@ -1,6 +1,9 @@
 name: Basilisk II
 description: 68k Macintosh emulator for running classic Mac OS (7.x - 8.1)
 category: emulators
+setup: |
+  Needs a ROM image from your own 68k Macintosh and a Mac OS install disc image. Name both
+  in the settings window, and create a disk to install to.
 source:
   type: github-release
   repo: Korkman/macemu-appimage-builder

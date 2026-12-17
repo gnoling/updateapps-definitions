@@ -1,6 +1,8 @@
 name: Chiaki-NG
 description: PS4/PS5 Remote Play streaming client
 category: emulators
+setup: |
+  Needs a PS4 or PS5 with Remote Play turned on. Register the console on the first start.
 source:
   type: github-release
   repo: streetpea/chiaki-ng

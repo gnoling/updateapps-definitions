@@ -4,6 +4,9 @@ category: tools
 notes: |
   Nightly CI build. The artifact is the bare AppImage (uploaded unzipped), named with the
   commit, so it's matched by regex.
+setup: |
+  Needs the 86Box ROM set: download https://github.com/86Box/roms and put it in
+  ${APPDIR}/86Box/roms.
 source:
   type: github-actions
   repo: 86Box/86Box

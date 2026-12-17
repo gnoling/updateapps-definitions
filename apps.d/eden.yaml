@@ -7,6 +7,9 @@ notes: |
   assets: builds are links in the release notes, hosted on nightly.eden-emu.dev. For another
   build change the pattern: amd64-gcc-standard, legacy-clang-pgo, steamdeck-clang-pgo,
   rog-ally-clang-pgo, aarch64-clang-pgo.
+setup: |
+  Needs prod.keys and the firmware, dumped from your own Switch. Install them with Tools >
+  Install Decryption Keys and Tools > Install Firmware.
 source:
   type: script
   lua: |

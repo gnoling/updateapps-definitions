@@ -1,6 +1,9 @@
 name: PCSX2
 description: Sony PlayStation 2 Emulator
 category: emulators
+setup: |
+  Needs a PlayStation 2 BIOS from your own console; no free one exists. Guide:
+  https://pcsx2.net/docs/setup/bios/
 source:
   type: github-release
   repo: PCSX2/pcsx2

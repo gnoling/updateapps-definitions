@@ -6,6 +6,8 @@ notes: |
   '_v3' is the PGO build for x86-64-v3 CPUs.
 desktop:
   keywords: [switch, nintendo, emulator]
+setup: |
+  Needs prod.keys and the firmware, dumped from your own Switch.
 source:
   type: github-release
   repo: citron-neo/CI

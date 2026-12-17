@@ -1,6 +1,9 @@
 name: DuckStation
 description: Fast PlayStation 1 emulator
 category: emulators
+setup: |
+  Needs a PlayStation BIOS image from your own console, any region (a PS2's works too).
+  Matching the games' region is best.
 source:
   type: github-release
   repo: stenzek/duckstation

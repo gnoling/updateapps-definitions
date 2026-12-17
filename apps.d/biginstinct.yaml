@@ -6,6 +6,8 @@ desktop:
   icon: biginstinct-icon.png
   generic_name: Killer Instinct Emulator
   keywords: [biginstinct, emulator]
+setup: |
+  Needs your own Killer Instinct arcade files: the ROMs and the hard disk image.
 source:
   type: html
   url: https://www.richwhitehouse.com/ki/index.php?content=download

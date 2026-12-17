@@ -1,6 +1,9 @@
 name: Gearcoleco
 description: ColecoVision emulator
 category: emulators
+setup: |
+  Needs the ColecoVision BIOS (colecovision.rom, CRC32 3aa93ef3): Emulator > BIOS. ADAM
+  software needs the ADAM firmware too.
 source:
   type: github-release
   repo: drhelius/Gearcoleco

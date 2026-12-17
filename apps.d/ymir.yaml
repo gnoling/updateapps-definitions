@@ -1,6 +1,9 @@
 name: Ymir
 description: Sega Saturn emulator
 category: emulators
+setup: |
+  Needs a Saturn BIOS (IPL ROM) in its roms/ipl folder, which the first start creates. It
+  picks the one for the disc's region.
 source:
   type: github-release
   repo: StrikerX3/Ymir

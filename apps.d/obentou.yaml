@@ -1,6 +1,8 @@
 name: Obentou
 description: NEC PC Engine / TurboGrafx-16 emulator
 category: emulators
+setup: |
+  Only ColecoVision games need a BIOS.
 source:
   type: github-release
   repo: yughias/Obentou

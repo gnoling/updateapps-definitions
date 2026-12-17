@@ -4,6 +4,9 @@ category: emulators
 notes: |
   The artifact is an un-zipped upload: the download is the AppImage itself, hence install
   type file.
+setup: |
+  Games start without one. Starting from the DS menu needs the BIOS and firmware of an
+  original DS or DS Lite.
 source:
   type: github-actions
   repo: melonDS-emu/melonDS

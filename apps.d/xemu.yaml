@@ -1,6 +1,9 @@
 name: xemu
 description: Original Microsoft Xbox game console emulator
 category: emulators
+setup: |
+  Needs the MCPX boot ROM, an Xbox BIOS (flash ROM) and a hard disk image; set them under
+  Machine > Settings > System. Details: https://xemu.app/docs/required-files/
 source:
   type: github-release
   repo: xemu-project/xemu

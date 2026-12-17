@@ -5,6 +5,9 @@ homepage: https://github.com/flyinghead/flycast
 notes: |
   The builds page is JavaScript rendering a public S3 bucket listing; flycast.lua reads the
   listing directly.
+setup: |
+  The Dreamcast BIOS (dc_boot.bin) is optional. Naomi and Atomiswave games need theirs:
+  naomi.zip and awbios.zip, from a MAME set.
 source:
   type: script
   script_file: flycast.lua

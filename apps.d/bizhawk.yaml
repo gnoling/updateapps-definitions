@@ -1,6 +1,9 @@
 name: BizHawk
 description: Multi-system emulator focused on TAS (tool-assisted speedrun) creation
 category: emulators
+setup: |
+  Some systems (PlayStation, Saturn, Sega CD and others) need a BIOS: put the files in
+  ${APPDIR}/bizhawk/Firmware, under any name. Config > Firmwares shows what's missing.
 source:
   type: github-release
   repo: TASEmulators/BizHawk

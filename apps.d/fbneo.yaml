@@ -4,6 +4,9 @@ category: emulators
 notes: |
   Linux builds exist only in the rolling 'latest' release, which CI deletes and recreates
   on every merge; versioned by publish time. While it's missing the app is skipped.
+setup: |
+  Needs arcade ROM sets that match this FBNeo version. Neo Geo games also need neogeo.zip,
+  the system's BIOS.
 source:
   type: github-release
   repo: finalburnneo/FBNeo

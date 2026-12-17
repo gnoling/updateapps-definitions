@@ -1,6 +1,9 @@
 name: RPCS3
 description: Sony PlayStation 3 Emulator
 category: emulators
+setup: |
+  Needs the PlayStation 3 firmware: download PS3UPDAT.PUP from Sony's PS3 system software
+  page, then File > Install Firmware.
 source:
   type: github-release
   repo: RPCS3/rpcs3-binaries-linux

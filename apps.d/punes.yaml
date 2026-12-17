@@ -1,6 +1,8 @@
 name: puNES
 description: Nintendo Entertainment System Emulator
 category: emulators
+setup: |
+  Only Famicom Disk System games need a BIOS, disksys.rom.
 source:
   type: github-release
   repo: punesemu/puNES

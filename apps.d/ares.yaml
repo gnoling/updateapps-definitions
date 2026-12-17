@@ -1,6 +1,9 @@
 name: ares
 description: Multi-system retro console emulator
 category: emulators
+setup: |
+  Cartridge consoles mostly need nothing. Disc systems (PlayStation, Mega CD, PC Engine
+  CD, Saturn) and a few others need a BIOS: set them under Settings > Firmware.
 source:
   type: github-release
   repo: bmsuseluda/ares-emu-appimage

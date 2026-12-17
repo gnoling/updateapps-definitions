@@ -1,6 +1,9 @@
 name: Vita3K
 description: PlayStation Vita Emulator
 category: emulators
+setup: |
+  Needs two packages from Sony: the PS Vita firmware and the separate font package.
+  Install both with File > Install Firmware. Guide: https://vita3k.org/quickstart
 source:
   type: github-release
   repo: Vita3K/Vita3K

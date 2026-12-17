@@ -1,6 +1,9 @@
 name: Hypseus Singe
 description: Multiple Arcade Laserdisc Emulator (Dragon's Lair, Space Ace, Singe games)
 category: emulators
+setup: |
+  Needs each game's ROM and laserdisc video. They go in roms/ and vldp/, and Singe games
+  in singe/, under ${APPDIR}/hypseus or ~/.hypseus.
 source:
   type: github-release
   repo: DirtBagXon/hypseus-singe

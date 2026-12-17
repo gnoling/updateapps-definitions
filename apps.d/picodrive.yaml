@@ -5,6 +5,8 @@ notes: |
   Built from source: the only release is 1.93 (2019) and CI uploads no Linux binary. This is
   the SDL 1.2 frontend CI builds (sdl12-compat on current Ubuntu); it reads skin/ and
   game_def.cfg from the working directory, so launch it from the app folder.
+setup: |
+  Only Mega-CD games need a BIOS, one for each region.
 source:
   type: git
   url: https://github.com/notaz/picodrive

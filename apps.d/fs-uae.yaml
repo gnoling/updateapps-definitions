@@ -1,6 +1,9 @@
 name: FS-UAE
 description: Commodore Amiga emulator (UAE-based, all Amiga models)
 category: emulators
+setup: |
+  Comes with a free Kickstart replacement; many games need the real Kickstart ROM of the
+  Amiga model they're for.
 source:
   type: github-release
   repo: FrodeSolheim/fs-uae

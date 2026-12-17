@@ -8,6 +8,9 @@ notes: |
   NanoBoyAdvance binary rather than the nightlies' AppImage. config.toml is user settings.
 desktop:
   exec: NanoBoyAdvance-x86_64.AppImage
+setup: |
+  Needs a Game Boy Advance BIOS; it asks on the first game. A free one works, less
+  accurately: https://github.com/Nebuleon/ReGBA (bios/gba_bios.bin).
 source:
   type: github-release
   repo: nba-emu/NanoBoyAdvance
