@@ -7,8 +7,8 @@ notes: |
   build takes a minute or two.
   The sed drops a flag that wxWidgets 3.2.4 (Ubuntu 24.04) doesn't know in that file and
   reports in an error box at every start; the program sets it in code anyway.
-  NR_EMBED_WEIGHTS=OFF leaves out the neural filter's model, 300 MB of the binary: that one
-  display filter doesn't work, the rest do.
+  NR_EMBED_WEIGHTS=ON keeps the neural filter's model, about 300 MB of the binary; OFF
+  leaves it out and that one filter stops working.
 desktop:
   generic_name: Game Boy Advance Emulator
   keywords: [gameboy, game boy, gbc, gba, nintendo, vba, vbam]
