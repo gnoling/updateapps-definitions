@@ -3,6 +3,11 @@ description: PC port of Driver 2 reverse-engineered from the PlayStation origina
 category: ports
 desktop:
   keywords: [driver2, psx, port]
+setup: |
+  Needs your own Driver 2 disc images (both CDs, English). Put them in
+  ${APPDIR}/REDRIVER2/install as Driver2CD1.bin and Driver2CD2.bin, check image= in
+  config.ini, and run _convert_cd_fmv_xa.sh (needs Java) for the movies and speech. Guide:
+  https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions
 source:
   type: github-release
   repo: OpenDriver2/REDRIVER2

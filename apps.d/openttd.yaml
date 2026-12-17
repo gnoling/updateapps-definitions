@@ -2,6 +2,9 @@ name: OpenTTD
 description: Open-source reimplementation of Transport Tycoon Deluxe
 category: ports
 homepage: https://www.openttd.org/
+setup: |
+  Needs a graphics set to run: OpenGFX, or the .grf files of the original Transport Tycoon
+  Deluxe in baseset/. Sound and music sets are optional.
 source:
   type: yaml
   url: https://cdn.openttd.org/openttd-releases/latest.yaml

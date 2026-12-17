@@ -4,6 +4,9 @@ category: ports
 notes: |
   The .flatpak bundle, not the AppImage: from v0.3.1-beta2 the AppImage and tarball need
   glibc 2.43. It needs the org.freedesktop.Platform 26.08 runtime.
+setup: |
+  Needs the December 2000 prototype ROM (the one Forest of Illusion released in 2021),
+  unpatched.
 source:
   type: github-release
   repo: DinosaurPlanetRecomp/dino-recomp

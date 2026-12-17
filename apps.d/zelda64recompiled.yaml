@@ -1,6 +1,8 @@
 name: 'Zelda 64: Recompiled'
 description: 'PC port of The Legend of Zelda: Majora''s Mask via N64 recompilation'
 category: ports
+setup: |
+  Needs your own Majora's Mask ROM, US version only. Pick it in the main menu.
 source:
   type: github-release
   repo: Zelda64Recomp/Zelda64Recomp

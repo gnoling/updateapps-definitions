@@ -1,6 +1,9 @@
 name: DevilutionX (Diablo)
 description: Open-source reimplementation of Diablo 1 and Hellfire
 category: ports
+setup: |
+  Needs DIABDAT.MPQ from the original Diablo, or spawn.mpq from the shareware version.
+  Hellfire also needs hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq.
 source:
   type: github-release
   repo: diasurgical/devilutionX

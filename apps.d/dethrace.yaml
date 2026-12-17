@@ -3,10 +3,13 @@ description: Reverse-engineered Carmageddon (1997) engine — needs the original
 category: ports
 notes: |
   Needs SDL3 installed: it dlopens libSDL3.so.0, so ldd looks clean even when it's missing.
-  Needs Carmageddon's DATA/ folder in the install directory.
 desktop:
   generic_name: Carmageddon Port
   keywords: [carmageddon, dethrace, racing, decomp, port]
+setup: |
+  Needs SDL3 installed, and the files of the original Carmageddon in ${APPDIR}/dethrace:
+  its DATA folder has to be beside the program. MUSIC/Track02.ogg and up replace the CD
+  audio.
 source:
   type: github-release
   repo: dethrace-labs/dethrace

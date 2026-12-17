@@ -4,6 +4,10 @@ category: ports
 notes: |
   Upstream's Linux build is a zip holding a .flatpak bundle, hence nested, like
   unleashedrecomp. It needs the org.freedesktop.Platform 25.08 runtime.
+setup: |
+  Needs the files of your own Xbox 360 copy of Sonic the Hedgehog (2006), unmodified. The
+  installer asks for them on the first start. Dumping guides:
+  https://github.com/sonicnext-dev/MarathonRecomp/tree/main/docs
 source:
   type: github-release
   repo: sonicnext-dev/MarathonRecomp

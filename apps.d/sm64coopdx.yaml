@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Super Mario 64 Co-op
   keywords: [mario, sm64, coop, multiplayer, n64, port]
+setup: |
+  Needs your own unmodified Super Mario 64 ROM, US version, as .z64: put it beside the
+  program in ${APPDIR}/sm64coopdx.
 source:
   type: github-release
   repo: coop-deluxe/sm64coopdx

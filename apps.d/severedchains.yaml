@@ -7,6 +7,8 @@ notes: |
 desktop:
   generic_name: The Legend of Dragoon Port
   keywords: [legend, dragoon, severed, chains, psx, playstation, rpg, port]
+setup: |
+  Needs your own Legend of Dragoon disc images, all four, in ${APPDIR}/severedchains/isos.
 source:
   type: github-release
   repo: Legend-of-Dragoon-Modding/Severed-Chains

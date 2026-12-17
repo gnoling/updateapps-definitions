@@ -1,6 +1,9 @@
 name: Dusk (Twilight Princess)
 description: 'Open-source PC port of The Legend of Zelda: Twilight Princess'
 category: ports
+setup: |
+  Needs your own Twilight Princess disc image, GameCube or Wii, any region but Korea's Wii
+  one.
 source:
   type: github-release
   repo: TwilitRealm/dusk

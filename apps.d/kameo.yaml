@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Kameo Port
   keywords: [kameo, xbox360, recomp, rexglue, port]
+setup: |
+  Needs your own Kameo disc image, extracted into ${APPDIR}/kameo/assets: extract-xiso -d
+  assets kameo.iso
 source:
   type: github-release
   repo: birabittoh/KameoRePowered

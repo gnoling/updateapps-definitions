@@ -1,6 +1,9 @@
 name: CorsixTH (Theme Hospital)
 description: Open-source reimplementation of the Bullfrog game Theme Hospital
 category: ports
+setup: |
+  Needs the data from the original Theme Hospital (CD or GOG); pick its HOSP folder on the
+  first start. The demo works too, with one level: https://th.corsix.org/Demo.zip
 source:
   type: github-release
   repo: CorsixTH/CorsixTH

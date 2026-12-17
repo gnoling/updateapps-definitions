@@ -7,6 +7,10 @@ notes: |
 desktop:
   generic_name: Perfect Dark PC Port
   keywords: [perfectdark, n64, rare, port, decomp, fps]
+setup: |
+  Needs your own Perfect Dark ROM as ${APPDIR}/perfect-dark-pc-port/data/pd.ntsc-final.z64
+  (US 1.1). For the European or Japanese ROM, use pd.pal-final.z64 with pd.pal.x86_64, or
+  pd.jpn-final.z64 with pd.jpn.x86_64.
 source:
   type: github-actions
   repo: perfect-dark-pc-port/perfect_dark

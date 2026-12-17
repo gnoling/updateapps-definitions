@@ -4,6 +4,8 @@ category: ports
 desktop:
   generic_name: Mega Man 64 Port
   keywords: [megaman, mega, man, '64', legends, volnutt, recomp, recompiled, n64, port]
+setup: |
+  Needs your own Mega Man 64 ROM, US version. Pick it in the main menu.
 source:
   type: github-release
   repo: MegaMan64Recomp/MegaMan64Recompiled

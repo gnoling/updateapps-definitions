@@ -1,6 +1,9 @@
 name: Woof!
 description: Vanilla-feel Doom source port with modern conveniences
 category: ports
+setup: |
+  Needs an IWAD (DOOM.WAD, DOOM2.WAD and so on) in ~/.local/share/games/doom, or in the
+  folder the DOOMWADDIR variable names.
 source:
   type: github-release
   repo: fabiangreffrath/woof

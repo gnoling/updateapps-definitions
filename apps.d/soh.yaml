@@ -1,6 +1,9 @@
 name: Ship of Harkinian
 description: 'Native PC port of The Legend of Zelda: Ocarina of Time'
 category: ports
+setup: |
+  Needs your own Ocarina of Time ROM; it asks on the first start. Check that it's a
+  supported dump at https://ship.equipment/.
 source:
   type: github-actions
   repo: HarbourMasters/Shipwright

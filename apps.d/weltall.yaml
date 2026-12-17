@@ -3,6 +3,9 @@ description: Unreal Engine port of Xenogears with modern features
 category: ports
 notes: |
   The Linux zip was Weltall-<v>-Linux.zip up to 1.0.4 and -Linux-x64.zip since 1.0.5.
+setup: |
+  Needs your own Xenogears disc images (USA, or a supported English undub) in
+  ${APPDIR}/weltall/Games. BIN/CUE is best: movies are silent from ISO.
 source:
   type: github-release
   repo: Roman215/Weltall

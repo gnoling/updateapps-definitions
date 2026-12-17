@@ -1,6 +1,9 @@
 name: DSDA-Doom
 description: Doom source port focused on speedrunning, demos, and accurate replays
 category: ports
+setup: |
+  Needs an IWAD (DOOM.WAD, DOOM2.WAD and so on) in ~/.local/share/games/doom, or in the
+  folder the DOOMWADDIR variable names.
 source:
   type: github-release
   repo: kraflab/dsda-doom

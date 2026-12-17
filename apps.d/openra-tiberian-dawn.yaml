@@ -1,6 +1,8 @@
 name: OpenRA - Tiberian Dawn
 description: 'Open-source remake of Command & Conquer: Tiberian Dawn'
 category: ports
+setup: |
+  Needs no game files of your own: it offers to download what it needs on the first start.
 source:
   type: github-release
   repo: OpenRA/OpenRA

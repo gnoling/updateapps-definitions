@@ -4,6 +4,8 @@ category: ports
 desktop:
   generic_name: Bomberman 64 Port
   keywords: [bomberman, n64, recomp, port]
+setup: |
+  Needs your own Bomberman 64 ROM, US version only. Pick it in the main menu.
 source:
   type: github-release
   repo: RevoSucks/BM64Recomp

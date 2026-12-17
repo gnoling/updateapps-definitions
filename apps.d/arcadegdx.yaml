@@ -1,6 +1,10 @@
 name: Arcade GDX
 description: Runs Mario Kart Arcade GP DX on Linux with an emulated cabinet and offline cards
 category: ports
+setup: |
+  Needs your own dump of Mario Kart Arcade GP DX (the folder with MK_AGP3_FINAL.exe), plus
+  Wine, winetricks and cabextract. Pick the folder in the window and press Build; the
+  first build takes a few minutes.
 source:
   type: github-release
   repo: MrPinguimBr/Arcade-GDX

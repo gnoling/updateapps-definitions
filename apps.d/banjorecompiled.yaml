@@ -4,6 +4,8 @@ category: ports
 desktop:
   generic_name: Banjo-Kazooie Port
   keywords: [banjo, kazooie, recomp, recompiled, n64, port]
+setup: |
+  Needs your own Banjo-Kazooie ROM, US 1.0 only. Pick it in the main menu.
 source:
   type: github-release
   repo: BanjoRecomp/BanjoRecomp

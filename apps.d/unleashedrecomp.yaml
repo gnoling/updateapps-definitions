@@ -4,6 +4,9 @@ category: ports
 notes: |
   Upstream's Linux build is a zip holding a .flatpak bundle, hence nested. It needs the
   end-of-life org.freedesktop.Platform 23.08 runtime.
+setup: |
+  Needs the files of your own Xbox 360 copy of Sonic Unleashed, unmodified. The installer
+  asks for them on the first start.
 source:
   type: github-release
   repo: hedge-dev/UnleashedRecomp

@@ -6,6 +6,9 @@ notes: |
   Ships from the project site, version in the filename. *.json is excluded: user settings.
 desktop:
   keywords: [duke, nukem, recomp, n64, port]
+setup: |
+  Needs your own Duke Nukem: Zero Hour ROM, US version; it asks on the first start. The
+  Wizard in ${APPDIR}/DNZHRecompiled changes mod presets and keys.
 source:
   type: html
   url: https://dnzh-overclocked.com/

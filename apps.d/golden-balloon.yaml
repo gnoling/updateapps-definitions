@@ -1,6 +1,9 @@
 name: Golden Balloon
 description: A native port of the 1997 Nintendo 64 kart racer, Diddy Kong Racing
 category: ports
+setup: |
+  Needs your own Diddy Kong Racing ROM, US 1.1 or European 1.1. Drag it onto the launcher
+  or paste its path. Checker: https://akratch.github.io/golden-balloon/rom-check.html
 source:
   type: github-release
   repo: akratch/goldenballoon

@@ -1,6 +1,9 @@
 name: OpenRCT2
 description: Open-source reimplementation of RollerCoaster Tycoon 2
 category: ports
+setup: |
+  Needs the files of the original RollerCoaster Tycoon 2 (Steam or GOG). RollerCoaster
+  Tycoon 1 can be added for its scenarios.
 source:
   type: github-release
   repo: OpenRCT2/OpenRCT2

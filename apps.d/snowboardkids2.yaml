@@ -4,6 +4,8 @@ category: ports
 desktop:
   generic_name: Snowboard Kids 2 Port
   keywords: [snowboardkids, n64, recomp, port]
+setup: |
+  Needs your own Snowboard Kids 2 ROM, US version only. Pick it in the main menu.
 source:
   type: github-release
   repo: cdlewis/snowboardkids2-recomp

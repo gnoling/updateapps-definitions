@@ -7,6 +7,9 @@ notes: |
   nightly, so mark-current first if a nightly is installed. To go back to nightlies:
     source: {type: github-actions, repo: HarbourMasters/Starship, workflow: GenerateBuilds,
              branch: main, artifact: Starship-linux}
+setup: |
+  Needs your own Star Fox 64 ROM, US 1.0 or 1.1, as .z64. A European or Japanese ROM can
+  be added for its voices.
 source:
   type: github-release
   repo: HarbourMasters/Starship

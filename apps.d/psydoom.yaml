@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: PlayStation Doom Port
   keywords: [doom, psx, playstation, sourceport]
+setup: |
+  Needs your own PlayStation disc image of Doom or Final Doom, any region, as a .cue file.
+  Pick it in the launcher.
 source:
   type: github-release
   repo: BodbDearg/PsyDoom

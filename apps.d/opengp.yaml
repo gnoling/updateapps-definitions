@@ -6,6 +6,9 @@ notes: |
 desktop:
   generic_name: Triforce Game Recompilation
   keywords: [mario, kart, arcade, gp, recomp, recompilation, triforce, namco]
+setup: |
+  Needs your own disc image of each game. Add them in the launcher, or put them in
+  ${APPDIR}/opengp/ISO; it then builds the games.
 source:
   type: github-release
   repo: OpenGP-dev/OpenGP

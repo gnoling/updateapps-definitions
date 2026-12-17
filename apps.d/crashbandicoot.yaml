@@ -6,6 +6,9 @@ notes: |
 desktop:
   generic_name: Crash Bandicoot PS1 Port
   keywords: [crash, bandicoot, ps1, psx, recomp, recompiled, recompone, naughtydog, port]
+setup: |
+  Needs your own Crash Bandicoot disc image, USA (SCUS-94900), as .chd or .cue with its
+  .bin. Choose it with Select disc; the first start builds the game.
 source:
   type: github-release
   repo: Matteo842/CrashBandicoot-Launcher

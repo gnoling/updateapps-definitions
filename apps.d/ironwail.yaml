@@ -1,6 +1,9 @@
 name: Ironwail
 description: High-performance Quake source port for modern hardware and large maps
 category: ports
+setup: |
+  Needs the original Quake. A Steam copy is found by itself; otherwise start it with
+  -basedir and the folder that holds id1.
 source:
   type: github-release
   repo: andrei-drexler/ironwail

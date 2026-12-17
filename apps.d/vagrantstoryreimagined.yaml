@@ -9,6 +9,10 @@ notes: |
   files without the top folder); both follow the same releases. No updateapps launcher: it
   would start a Windows .exe.
 desktop: false
+setup: |
+  Needs Wine, and your own Vagrant Story disc image (USA, BIN/CUE or CHD). Start
+  vsr-launcher.exe in ${APPDIR}/vagrantstoryreimagined and choose the image; it then
+  downloads a 12 GB texture pack.
 source:
   type: github-release
   repo: HDRcade-TylerFreeman/vagrant-story-reimagined

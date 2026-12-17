@@ -11,6 +11,9 @@ desktop:
   generic_name: Ultimate Mortal Kombat 3 Port
   keywords: [mortal kombat, umk3, mk3, fighting, midway, ios, decomp, port]
   wm_class: umk3-launcher
+setup: |
+  Needs your own iOS copy of Ultimate Mortal Kombat 3: the .ipa of version 1.2.59. The
+  launcher builds the game from it.
 source:
   type: github-release
   repo: MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled

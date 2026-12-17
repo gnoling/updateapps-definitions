@@ -1,6 +1,8 @@
 name: Ghost Ship
 description: Native PC port of Super Mario 64
 category: ports
+setup: |
+  Needs your own Super Mario 64 ROM, US or Japanese, as .z64. It asks on the first start.
 source:
   type: github-release
   repo: HarbourMasters/Ghostship

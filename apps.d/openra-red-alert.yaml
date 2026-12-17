@@ -1,6 +1,8 @@
 name: OpenRA - Red Alert
 description: 'Open-source remake of Command & Conquer: Red Alert'
 category: ports
+setup: |
+  Needs no game files of your own: it offers to download what it needs on the first start.
 source:
   type: github-release
   repo: OpenRA/OpenRA

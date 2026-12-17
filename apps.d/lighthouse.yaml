@@ -4,6 +4,8 @@ category: ports
 desktop:
   generic_name: Banjo-Kazooie Port
   keywords: [lighthouse, banjo, kazooie, harbourmasters, n64, port]
+setup: |
+  Needs your own Banjo-Kazooie ROM as .z64: US 1.0 or 1.1, Japanese or European.
 source:
   type: github-release
   repo: HarbourMasters/Lighthouse

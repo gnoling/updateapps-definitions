@@ -1,6 +1,9 @@
 name: OpenGOAL Launcher
 description: Launcher for OpenGOAL - the Jak and Daxter PC port project
 category: ports
+setup: |
+  Needs your own disc image (ISO) of each Jak and Daxter game, any retail version. Guide:
+  https://opengoal.dev/docs/usage/installation/
 source:
   type: github-release
   repo: open-goal/launcher

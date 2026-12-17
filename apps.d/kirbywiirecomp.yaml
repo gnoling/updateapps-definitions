@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Kirby Wii Port
   keywords: [kirby, wii, recomp, recompiled, moderngekko, port]
+setup: |
+  Needs your own Kirby's Return to Dream Land disc image (ISO or WBFS). Choose it in the
+  launcher, which extracts it.
 source:
   type: github-release
   repo: ExpansionPak/ModernGekko

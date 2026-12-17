@@ -1,6 +1,8 @@
 name: Spaghetti Kart
 description: Native PC port of Mario Kart 64
 category: ports
+setup: |
+  Needs your own Mario Kart 64 ROM, US version only, as .z64. It asks on the first start.
 source:
   type: github-release
   repo: HarbourMasters/SpaghettiKart

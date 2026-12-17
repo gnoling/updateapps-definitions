@@ -3,6 +3,10 @@ description: Open-source reimplementation and enhancement of Tomb Raider I-III a
 category: ports
 desktop:
   keywords: [tomb, raider, unfinished, business, ub, tr1, trx, expansion, lara, croft]
+setup: |
+  Needs the files of the original Tomb Raider games, copied into
+  ${APPDIR}/trx/games/<game>. What goes where:
+  https://github.com/LostArtefacts/TRX/blob/develop/docs/trx/INSTALLING.md
 source:
   type: github-release
   repo: LostArtefacts/TRX

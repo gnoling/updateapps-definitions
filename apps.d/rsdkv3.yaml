@@ -6,6 +6,8 @@ notes: |
 desktop:
   generic_name: Retro Engine v3
   keywords: [sonic, cd, rsdk, retro, engine, decomp, sega]
+setup: |
+  Needs Data.rsdk from your own copy of Sonic CD, in ${APPDIR}/soniccd.
 source:
   type: github-release
   repo: RSDKModding/RSDKv3-Decompilation

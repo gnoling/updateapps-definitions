@@ -1,6 +1,8 @@
 name: OpenRA - Dune 2000
 description: Open-source remake of Dune 2000 using the OpenRA engine
 category: ports
+setup: |
+  Needs no game files of your own: it offers to download what it needs on the first start.
 source:
   type: github-release
   repo: OpenRA/OpenRA

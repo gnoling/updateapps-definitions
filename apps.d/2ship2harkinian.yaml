@@ -1,6 +1,9 @@
 name: 2 Ship 2 Harkinian
 description: 'Native PC port of The Legend of Zelda: Majora''s Mask'
 category: ports
+setup: |
+  Needs your own Majora's Mask ROM: put it in ${APPDIR}/2ship2harkinian. Check that it's a
+  supported dump at https://2ship.equipment/.
 source:
   type: github-release
   repo: HarbourMasters/2ship2harkinian

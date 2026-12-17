@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Xbox 360 Game Recompilation
   keywords: [skate, skateboarding, recomp, recompilation, xbox, '360', ea]
+setup: |
+  Needs your own Xbox 360 disc image of Skate 3. Choose it with Select ISO on the first
+  start.
 source:
   type: github-release
   repo: mchughalex/skate3recomp

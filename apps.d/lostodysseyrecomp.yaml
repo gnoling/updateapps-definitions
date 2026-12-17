@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Xbox 360 Game Recompilation
   keywords: [lost, odyssey, recomp, recompilation, xbox, '360', mistwalker, jrpg]
+setup: |
+  Needs your own copy of Lost Odyssey for the Xbox 360: all four discs, from one edition
+  (USA/Europe or Asian). The importer opens on the first start; disc 1 is enough to begin.
 source:
   type: github-release
   repo: freefrank/LostOdysseyRecomp

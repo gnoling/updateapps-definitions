@@ -4,6 +4,10 @@ category: ports
 desktop:
   generic_name: Retro Engine v4
   keywords: [sonic, hedgehog, '1', rsdk, retro, engine, decomp, sega]
+setup: |
+  Needs Data.rsdk from your own copy of Sonic 1 or Sonic 2 (the 2013 versions). The
+  program looks in the folder it's started in, so give each game its own, such as
+  ${APPDIR}/sonic12/sonic1 and sonic2.
 source:
   type: github-release
   repo: RSDKModding/RSDKv4-Decompilation

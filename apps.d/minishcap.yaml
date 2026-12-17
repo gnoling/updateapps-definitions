@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Minish Cap Port
   keywords: [zelda, minishcap, gba, port, tmc]
+setup: |
+  Needs your own ROM of The Minish Cap in ${APPDIR}/minishcap, named baserom.gba (USA),
+  baserom_eu.gba or baserom_jp.gba.
 source:
   type: github-release
   repo: 999sian/tmc

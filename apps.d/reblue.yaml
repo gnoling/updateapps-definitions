@@ -4,6 +4,9 @@ category: ports
 desktop:
   generic_name: Blue Dragon Recompilation
   keywords: [blue, dragon, reblue, recomp, recompilation, xbox, '360', mistwalker, jrpg]
+setup: |
+  Needs your own Blue Dragon disc images: all three discs, global release. The setup
+  wizard asks for each one.
 source:
   type: github-release
   repo: zolaware/reblue

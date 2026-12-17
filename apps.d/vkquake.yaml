@@ -1,6 +1,9 @@
 name: vkQuake
 description: Vulkan-rendered Quake source port (QuakeSpasm-based)
 category: ports
+setup: |
+  Needs the original Quake: the folder that holds id1 goes in ${APPDIR}/vkquake, or name
+  it with -basedir. File names have to be lowercase (GOG's aren't).
 source:
   type: github-release
   repo: Novum/vkQuake

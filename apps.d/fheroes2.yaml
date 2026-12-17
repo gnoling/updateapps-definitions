@@ -3,6 +3,10 @@ description: Open-source reimplementation of Heroes of Might and Magic II
 category: ports
 desktop:
   icon: fheroes2.png
+setup: |
+  Needs the original Heroes of Might and Magic II: run extract_homm2_resources.sh in
+  ${APPDIR}/fheroes2, or copy its ANIM, DATA, MAPS and MUSIC folders there.
+  download_demo_version.sh fetches the free demo instead.
 source:
   type: github-release
   repo: ihhub/fheroes2

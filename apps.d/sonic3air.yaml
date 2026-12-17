@@ -3,6 +3,9 @@ description: 'Sonic 3: Angel Island Revisited - enhanced PC port of Sonic 3 & Kn
 category: ports
 desktop:
   icon: 'data/icon.png'
+setup: |
+  Needs the Sonic 3 & Knuckles ROM from the Steam version, Sonic_Knuckles_wSonic3.bin. An
+  installed Steam copy is found by itself; otherwise it asks on the first start.
 source:
   type: github-release
   repo: Eukaryot/sonic3air

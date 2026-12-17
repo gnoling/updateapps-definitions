@@ -3,6 +3,9 @@ description: Native PC port of Paper Mario 64
 category: ports
 desktop:
   keywords: [paper, mario, '64', paperboat, harbourmasters, port, n64]
+setup: |
+  Needs your own Paper Mario ROM, US version, in ${APPDIR}/paperboat. Checker:
+  https://paperboat.equipment/
 source:
   type: github-release
   repo: HarbourMasters/PaperBoat

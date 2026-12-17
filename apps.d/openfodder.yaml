@@ -7,6 +7,10 @@ notes: |
   artifact zip holds another zip, hence nested. Game data goes in Data/ beside the binary.
   Off by default: the build links SDL3 and SDL3_mixer, which Ubuntu 24.04
   doesn't package; install them first.
+setup: |
+  Needs SDL3 and SDL3_mixer, which Ubuntu 24.04 doesn't package. On the first start it
+  offers to download the demo data; the full Cannon Fodder games go in Data/ in
+  ${APPDIR}/openfodder.
 source:
   type: github-actions
   repo: OpenFodder/openfodder

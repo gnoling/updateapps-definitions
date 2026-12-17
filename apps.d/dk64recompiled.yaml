@@ -5,6 +5,8 @@ homepage: https://dk64recomp.com
 desktop:
   generic_name: Donkey Kong 64 Port
   keywords: [donkey, kong, dk64, rekongpiled, recomp, recompiled, n64, port]
+setup: |
+  Needs your own Donkey Kong 64 ROM, US version only. Pick it in the main menu.
 source:
   type: github-release
   repo: Rainchus/Donkey-Kong-64-Recompiled

@@ -11,6 +11,9 @@ desktop:
   generic_name: Super Mario Sunshine Port
   keywords: [mario, sunshine, gamecube, decomp, port, delfino, fludd]
   wm_class: sms-launcher
+setup: |
+  Needs your own Super Mario Sunshine disc image, North American (GMSE01, revision 0).
+  Choose it in the launcher, which builds the game from it.
 source:
   type: github-release
   repo: chasem-dev/sms-launcher

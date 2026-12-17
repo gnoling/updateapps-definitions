@@ -8,6 +8,9 @@ notes: |
   Since late 2026 the client is OpenTDU (it was opentdu_unix_vulkan, last built against glibc
   2.43) and the zip carries only it, the mod importer and opentdu_data/. Extraction never
   deletes, so an older install keeps the old binaries beside it.
+setup: |
+  Needs your own PC copy of Test Drive Unlimited, in the same folder: ${APPDIR}/opentdu
+  has to hold TestDriveUnlimited.exe and its EURO folder.
 source:
   type: github-release
   repo: opentestdriveunlimited/OpenTestDriveUnlimited

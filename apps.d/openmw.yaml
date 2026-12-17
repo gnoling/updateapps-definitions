@@ -1,6 +1,9 @@
 name: OpenMW
 description: 'Open-source reimplementation of The Elder Scrolls III: Morrowind'
 category: ports
+setup: |
+  Needs the original Morrowind installed. Start openmw-launcher first: it looks for the
+  game's files.
 source:
   type: github-release
   repo: OpenMW/openmw

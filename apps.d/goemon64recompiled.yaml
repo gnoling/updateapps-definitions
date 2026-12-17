@@ -6,6 +6,9 @@ notes: |
 desktop:
   generic_name: Mystical Ninja Starring Goemon Port
   keywords: [goemon, mysticalninja, recomp, recompiled, n64, port]
+setup: |
+  Needs your own Mystical Ninja Starring Goemon ROM, US version only. Pick it in the main
+  menu.
 source:
   type: github-release
   repo: klorfmorf/Goemon64Recomp
