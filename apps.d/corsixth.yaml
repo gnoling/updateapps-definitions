@@ -1,13 +1,31 @@
 name: CorsixTH (Theme Hospital)
 description: Open-source reimplementation of the Bullfrog game Theme Hospital
 category: ports
+notes: |
+  Built from source. The install prefix is compiled in (where CorsixTH.lua is found), so it
+  installs with prefix $DEST into a staging folder. It needs the Lua modules lpeg and
+  luafilesystem at run time, and SDL3_mixer (no Ubuntu 24.04 package; build it, or set
+  -DFETCH_SDL_MIXER=ON and ship its library). The update check is off.
+  -fpermissive: FFmpeg 6.1 (Ubuntu 24.04) declares swr_convert's input without the const
+  upstream now passes; the conversion only adds const.
 setup: |
   Needs the data from the original Theme Hospital (CD or GOG); pick its HOSP folder on the
   first start. The demo works too, with one level: https://th.corsix.org/Demo.zip
 source:
-  type: github-release
-  repo: CorsixTH/CorsixTH
-asset: '*x86_64.AppImage'
+  type: git
+  url: https://github.com/CorsixTH/CorsixTH
+  branch: master
 install:
-  type: file
-  dest: ${APPIMAGEDIR}/CorsixTH.AppImage
+  type: build
+  dest: ${APPDIR}/corsixth
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$DEST" -DWITH_UPDATE_CHECK=OFF -DCMAKE_CXX_FLAGS=-fpermissive
+    - ninja -C build
+    - rm -rf stage inst && DESTDIR="$SRC/stage" ninja -C build install && mv "stage$DEST" inst
+  artifacts: [inst/bin, inst/share]
+  needs:
+    commands: [cmake, ninja, c++]
+    pkg-config: [sdl3, sdl3-mixer, lua5.4, freetype2, fluidsynth, libavcodec, libswscale, libswresample]
+    apt: [cmake, ninja-build, g++, liblua5.4-dev, lua-lpeg, lua-filesystem, libfreetype-dev,
+          libfluidsynth-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev,
+          libswscale-dev, librtmidi-dev]

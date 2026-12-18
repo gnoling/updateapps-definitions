@@ -2,12 +2,20 @@ name: SkyEmu
 description: Game Boy, Game Boy Advance, and Nintendo DS emulator
 category: emulators
 notes: |
-  Upstream also publishes nightlies; this tracks releases.
+  Built from source (dev branch): upstream's CI builds need glibc 2.43.
 source:
-  type: github-release
-  repo: skylersaleh/SkyEmu
-asset: '*-Linux.zip'
+  type: git
+  url: https://github.com/skylersaleh/SkyEmu
+  branch: dev
 install:
-  type: extract
+  type: build
   dest: ${APPDIR}/skyemu
-  executables: [SkyEmu]
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release
+    - ninja -C build
+  artifacts: [build/bin/SkyEmu]
+  needs:
+    commands: [cmake, ninja, c++]
+    pkg-config: [x11, xi, xrandr, xinerama, xcursor, gl, egl, alsa]
+    apt: [cmake, ninja-build, g++, libx11-dev, libxi-dev, libxrandr-dev, libxinerama-dev,
+          libxcursor-dev, libgl1-mesa-dev, libegl1-mesa-dev, libasound2-dev]

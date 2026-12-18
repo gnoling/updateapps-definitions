@@ -1,10 +1,20 @@
 name: Czkawka
 description: Fast duplicate file, empty folder, and similar image finder
 category: tools
+notes: |
+  Built from source: master's CI no longer builds the GTK GUI (Krokiet replaces it), but the
+  code is maintained. Needs a recent Rust (rust-version in Cargo.toml; rustup update).
 source:
-  type: github-release
-  repo: qarmin/czkawka
-asset: linux_czkawka_gui_x86_64
+  type: git
+  url: https://github.com/qarmin/czkawka
+  branch: master
 install:
-  type: file
-  dest: ${APPDIR}/czkawka/czkawka_gui
+  type: build
+  dest: ${APPDIR}/czkawka
+  steps:
+    - cargo build --release --locked -p czkawka_gui
+  artifacts: [target/release/czkawka_gui]
+  needs:
+    commands: [cargo, cc]
+    pkg-config: [gtk4]
+    apt: [libgtk-4-dev]

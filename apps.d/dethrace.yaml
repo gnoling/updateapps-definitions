@@ -2,7 +2,8 @@ name: Dethrace
 description: Reverse-engineered Carmageddon (1997) engine — needs the original DATA folder here
 category: ports
 notes: |
-  Needs SDL3 installed: it dlopens libSDL3.so.0, so ldd looks clean even when it's missing.
+  Built from source: upstream's CI builds need glibc 2.43. SDL is loaded at run time
+  (SDL_DYNAMIC); it needs SDL3 installed, and ldd looks clean even when it's missing.
 desktop:
   generic_name: Carmageddon Port
   keywords: [carmageddon, dethrace, racing, decomp, port]
@@ -11,11 +12,18 @@ setup: |
   its DATA folder has to be beside the program. MUSIC/Track02.ogg and up replace the CD
   audio.
 source:
-  type: github-release
-  repo: dethrace-labs/dethrace
-asset: '*linux-x64.tar.gz'
+  type: git
+  url: https://github.com/dethrace-labs/dethrace
+  branch: main
+  submodules: true
 install:
-  type: extract
+  type: build
   dest: ${APPDIR}/dethrace
-  strip: 1
-  executables: [dethrace]
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF -DDETHRACE_PLATFORM_SDL3=ON -DDETHRACE_PLATFORM_SDL_DYNAMIC=ON
+    - ninja -C build
+  artifacts: [build/dethrace]
+  needs:
+    commands: [cmake, ninja, c++]
+    pkg-config: [sdl3, gl]
+    apt: [cmake, ninja-build, g++, libgl-dev, libglu1-mesa-dev, libxext-dev]
