@@ -4,9 +4,13 @@ category: emulators
 setup: |
   Needs a PlayStation BIOS image from your own console, any region (a PS2's works too).
   Matching the games' region is best.
+notes: |
+  Follows the rolling preview tag, as before. Upstream's numbered releases (v0.1-*) carry
+  only Windows and Mac builds, and the newest of them comes first in the listing.
 source:
   type: github-release
   repo: stenzek/duckstation
+  tag: preview
 asset: '*x64.AppImage'
 install:
   type: file

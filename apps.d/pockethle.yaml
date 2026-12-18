@@ -1,10 +1,13 @@
 name: PocketHLE
 description: High-level Windows Mobile, Pocket PC and Gizmondo emulator
 category: emulators
+notes: |
+  skip_unmatched: upstream also posts releases with no files, such as announcements.
 source:
   type: github-release
   repo: j92580498-max/PocketHLE
   channel: stable
+  skip_unmatched: true
 asset: PocketHLE-linux-x86_64.tar.gz
 install:
   type: extract
