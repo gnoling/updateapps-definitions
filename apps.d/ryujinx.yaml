@@ -3,13 +3,14 @@ description: Nintendo Switch emulator
 category: emulators
 enabled: false
 notes: |
-  new home https://git.ryujinx.app/ryubing/ryujinx/-/releases
+  Canary builds, on Ryubing's own Forgejo since GitHub took the repositories down.
 setup: |
   Needs prod.keys and the firmware, dumped from your own Switch.
 source:
-  type: github-release
-  repo: Ryubing/Ryujinx
-asset: '*x64.AppImage'
+  type: forgejo
+  host: git.ryujinx.app
+  repo: Ryubing/Canary
+asset: 'ryujinx-canary-*-x64.AppImage'
 install:
   type: file
   dest: ${APPIMAGEDIR}/Ryujinx.AppImage

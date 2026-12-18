@@ -3,17 +3,15 @@ description: DOS Retro-Engine Emulator for Aaron Giles' Multi-Media games (Lucas
 category: ports
 homepage: https://dreamm.aarongiles.com/
 notes: |
-  Releases are on the front page; /beta/ was retired when 4.0 shipped. The links use
-  backslashes (href='releases\dreamm-4.0-linux-x64.tgz'), resolved as a browser would.
+  dreamm.lua takes a beta from /beta/ while one is offered, otherwise the front page's
+  release. Between betas the beta page keeps its links in an HTML comment.
 desktop:
   icon: dreamm.png
 setup: |
   Needs your own copies of the LucasArts games it runs. Add them in its Game Manager.
 source:
-  type: html
-  url: https://dreamm.aarongiles.com/
-  select: 'a[href*="linux-x64"]'
-  attr: href
+  type: script
+  script_file: dreamm.lua
 install:
   type: extract
   dest: ${APPDIR}/DREAMM

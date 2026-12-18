@@ -2,15 +2,16 @@ name: Inkscape
 description: Professional vector graphics editor (SVG)
 category: tools
 homepage: https://inkscape.org/
+notes: |
+  Development builds: inkscape.lua takes the AppImage from the newest master pipeline on
+  GitLab. Stable releases are at https://inkscape.org/release/.
 desktop:
   args: '%F'
   categories: Graphics;VectorGraphics;
 source:
-  type: html
-  url: https://inkscape.org/release/all/gnulinux/appimage/
-  select: 'a[href*=".AppImage"]'
-  attr: href
-  exclude_regex: '\.sig$'
+  type: script
+  script_file: inkscape.lua
 install:
-  type: file
+  type: extract-one
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/Inkscape.AppImage

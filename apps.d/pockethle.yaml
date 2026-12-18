@@ -2,15 +2,18 @@ name: PocketHLE
 description: High-level Windows Mobile, Pocket PC and Gizmondo emulator
 category: emulators
 notes: |
-  skip_unmatched: upstream also posts releases with no files, such as announcements.
+  Development moved to guizmox/PocketHLE ("Reborn") in 2026-12, whose releases have no Linux
+  build; its CI builds one.
 source:
-  type: github-release
-  repo: j92580498-max/PocketHLE
-  channel: stable
-  skip_unmatched: true
-asset: PocketHLE-linux-x86_64.tar.gz
+  type: github-actions
+  repo: guizmox/PocketHLE
+  workflow: CI
+  branch: main
+  event: push
+  artifact: PocketHLE-Reborn-linux-x86_64
 install:
   type: extract
+  nested: true
   dest: ${APPDIR}/pockethle
   strip: 1
   executables: [pockethle-gui, pockethle]
