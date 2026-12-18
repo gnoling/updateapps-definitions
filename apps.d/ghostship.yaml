@@ -4,9 +4,12 @@ category: ports
 setup: |
   Needs your own Super Mario 64 ROM, US or Japanese, as .z64. It asks on the first start.
 source:
-  type: github-release
+  type: github-actions
   repo: HarbourMasters/Ghostship
-asset: '*Linux.zip'
+  workflow: GenerateBuilds
+  branch: develop
+  event: push
+  artifact: Ghostship-linux
 install:
   type: extract
   dest: ${APPDIR}/ghostship

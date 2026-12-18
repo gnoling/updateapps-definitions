@@ -1,13 +1,18 @@
 name: Geargrafx
 description: NEC PC Engine / TurboGrafx-16 / SuperGrafx emulator
 category: emulators
+notes: |
+  CI builds of the default branch. The ubuntu24.04 artifact: the 26.04 one needs glibc 2.43.
 setup: |
   HuCard games need nothing. CD-ROM games need a BIOS: System Card 3.0 (MD5
   38179df8f4ac870017db21ebcbf53114) is best.
 source:
-  type: github-release
+  type: github-actions
   repo: drhelius/Geargrafx
-asset: '*ubunt*24.04*x64.zip'
+  workflow: Build and Release
+  branch: main
+  event: push
+  artifact_regex: '-desktop-ubuntu24\.04-x64$'
 install:
   type: extract
   dest: ${APPDIR}/geargrafx

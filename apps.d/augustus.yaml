@@ -5,8 +5,13 @@ setup: |
   Needs the files of the original Caesar 3, patched to 1.0.1.0. It asks for the folder,
   which has to be writable: saves go there.
 source:
-  type: github-release
+  type: github-actions
   repo: Keriew/augustus
+  workflow: Build Augustus
+  branch: master
+  event: push
+  artifact: Linux AppImage
 install:
-  type: file
+  type: extract-one
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/augustus.AppImage

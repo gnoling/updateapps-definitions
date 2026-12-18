@@ -2,9 +2,13 @@ name: PPSSPP
 description: Sony PlayStation Portable (PSP) Emulator
 category: emulators
 source:
-  type: github-release
+  type: github-actions
   repo: hrydgard/ppsspp
-asset: '*anylinux-x86_64.AppImage'
+  workflow: Generate Linux AppImage
+  branch: master
+  event: push
+  artifact_regex: '^linux-.*-x86_64 AppImage$'
 install:
-  type: file
+  type: extract-one
+  member: '*-x86_64.AppImage'
   dest: ${APPIMAGEDIR}/ppsspp

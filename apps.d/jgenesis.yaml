@@ -8,9 +8,13 @@ setup: |
   Most systems need nothing. Sega CD and Game Boy Advance games need a BIOS, set in the
   options.
 source:
-  type: github-release
+  type: github-actions
   repo: jsgroth/jgenesis
-asset: 'jgenesis_*_x86_64.AppImage'
+  workflow: release.yml
+  branch: master
+  event: push
+  artifact: linux-x86_64-appimage
 install:
-  type: file
+  type: extract-one
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/jgenesis-gui.AppImage

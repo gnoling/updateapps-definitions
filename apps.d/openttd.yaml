@@ -2,14 +2,16 @@ name: OpenTTD
 description: Open-source reimplementation of Transport Tycoon Deluxe
 category: ports
 homepage: https://www.openttd.org/
+notes: |
+  Nightlies of master. A game saved by a nightly may not load in an older build.
 setup: |
   Needs a graphics set to run: OpenGFX, or the .grf files of the original Transport Tycoon
   Deluxe in baseset/. Sound and music sets are optional.
 source:
   type: yaml
-  url: https://cdn.openttd.org/openttd-releases/latest.yaml
+  url: https://cdn.openttd.org/openttd-nightlies/latest.yaml
   version: '.latest[0].version'
-  download: 'https://cdn.openttd.org/openttd-releases/{{.Version}}/openttd-{{.Version}}-linux-generic-amd64.tar.xz'
+  url_jq: '"https://cdn.openttd.org/openttd-nightlies/" + (.latest[0].folder | tostring) + "/" + .latest[0].version + "/openttd-" + .latest[0].version + "-linux-generic-amd64.tar.xz"'
 install:
   type: extract
   dest: ${APPDIR}/openttd

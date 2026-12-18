@@ -5,9 +5,13 @@ setup: |
   Needs an IWAD (DOOM.WAD, DOOM2.WAD and so on) in ~/.local/share/games/doom, or in the
   folder the DOOMWADDIR variable names.
 source:
-  type: github-release
-  repo: kraflab/dsda-doom
-asset: 'dsda-doom-*-linux-x86_64.appimage'
+  type: github-actions
+  repo: dsda-org/dsda-doom
+  workflow: Continuous Integration
+  branch: master
+  event: push
+  artifact: linux_gcc
 install:
-  type: file
+  type: extract-one
+  member: '*-linux-x86_64.appimage'
   dest: ${APPIMAGEDIR}/dsda-doom.AppImage

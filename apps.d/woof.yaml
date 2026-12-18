@@ -5,9 +5,13 @@ setup: |
   Needs an IWAD (DOOM.WAD, DOOM2.WAD and so on) in ~/.local/share/games/doom, or in the
   folder the DOOMWADDIR variable names.
 source:
-  type: github-release
+  type: github-actions
   repo: fabiangreffrath/woof
-asset: 'Woof-*-Linux.[Aa]pp[Ii]mage'
+  workflow: Build
+  branch: master
+  event: push
+  artifact: AppImage
 install:
-  type: file
+  type: extract-one
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/Woof.AppImage

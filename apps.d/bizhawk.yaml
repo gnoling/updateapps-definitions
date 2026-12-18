@@ -5,9 +5,12 @@ setup: |
   Some systems (PlayStation, Saturn, Sega CD and others) need a BIOS: put the files in
   ${APPDIR}/bizhawk/Firmware, under any name. Config > Firmwares shows what's missing.
 source:
-  type: github-release
+  type: github-actions
   repo: TASEmulators/BizHawk
-asset: '*linux-x64.tar.gz'
+  workflow: Build and test main solution
+  branch: master
+  event: push
+  artifact: BizHawk-dev-linux
 install:
   type: extract
   dest: ${APPDIR}/bizhawk

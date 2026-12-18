@@ -5,9 +5,13 @@ setup: |
   Needs the files of the original RollerCoaster Tycoon 2 (Steam or GOG). RollerCoaster
   Tycoon 1 can be added for its scenarios.
 source:
-  type: github-release
+  type: github-actions
   repo: OpenRCT2/OpenRCT2
-asset: '*linux-x86_64.AppImage'
+  workflow: CI
+  branch: develop
+  event: push
+  artifact_regex: '^OpenRCT2-.*-AppImage$'
 install:
-  type: file
+  type: extract-one
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/OpenRCT2.AppImage

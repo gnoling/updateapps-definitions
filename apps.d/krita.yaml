@@ -2,12 +2,14 @@ name: Krita
 description: Professional free and open source digital painting program
 category: tools
 homepage: https://krita.org/
+notes: |
+  Krita Next: KDE's nightly AppImage of master.
 desktop:
   categories: Graphics;
 source:
   type: html
-  url: https://krita.org/en/download/
-  select: '#linux-download > a:nth-child(1)'
+  url: https://cdn.kde.org/ci-builds/graphics/krita/master/linux/
+  select: 'a[href$="-x86_64.AppImage"]'
   attr: href
 install:
   type: file

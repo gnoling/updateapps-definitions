@@ -9,10 +9,12 @@ setup: |
   installer asks for them on the first start. Dumping guides:
   https://github.com/sonicnext-dev/MarathonRecomp/tree/main/docs
 source:
-  type: github-release
+  type: github-actions
   repo: sonicnext-dev/MarathonRecomp
-  channel: stable
-asset: MarathonRecomp-Flatpak-x86_64.zip
+  workflow: validate-internal
+  branch: main
+  event: push
+  artifact: MarathonRecomp-Flatpak-x86_64
 install:
   type: flatpak
   nested: true

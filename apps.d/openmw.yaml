@@ -1,17 +1,18 @@
 name: OpenMW
 description: 'Open-source reimplementation of The Elder Scrolls III: Morrowind'
 category: ports
+notes: |
+  Release candidates included. Since 0.52 the tarball has no top folder and the programs
+  are the binaries themselves (no .x86_64 wrappers); 0.51's leftovers in dest are unused.
 setup: |
   Needs the original Morrowind installed. Start openmw-launcher first: it looks for the
   game's files.
 source:
   type: github-release
   repo: OpenMW/openmw
-  channel: stable
   version_from: tag
-asset: '*Linux-64Bit.tar.gz'
+asset: 'OpenMW-*-Linux-x86_64.tar.xz'
 install:
   type: extract
   dest: ${APPDIR}/openmw
-  strip: 1
-  executables: ['*.x86_64']
+  executables: [openmw, openmw-launcher, openmw-cs, openmw-wizard]

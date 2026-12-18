@@ -2,10 +2,12 @@ name: SharpEmu
 description: PlayStation 5 emulator
 category: emulators
 source:
-  type: github-release
+  type: github-actions
   repo: sharpemu/sharpemu
-  channel: stable
-asset: '*-linux-x64.tar.gz'
+  workflow: Build and Release
+  branch: main
+  event: push
+  artifact_regex: '^sharpemu-linux-x64-'
 install:
   type: extract
   dest: ${APPDIR}/sharpemu

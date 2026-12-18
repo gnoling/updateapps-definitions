@@ -1,12 +1,17 @@
 name: Gearlynx
 description: Atari Lynx emulator
 category: emulators
+notes: |
+  CI builds of the default branch. The ubuntu24.04 artifact: the 26.04 one needs glibc 2.43.
 setup: |
   Needs the Atari Lynx BIOS (MD5 fcd403db69f54290b51035d82f835e7b).
 source:
-  type: github-release
+  type: github-actions
   repo: drhelius/Gearlynx
-asset: '*ubuntu*24.04*x64.zip'
+  workflow: Build and Release
+  branch: main
+  event: push
+  artifact_regex: '-desktop-ubuntu24\.04-x64$'
 install:
   type: extract
   dest: ${APPDIR}/gearlynx

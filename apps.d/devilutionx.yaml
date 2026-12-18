@@ -5,9 +5,13 @@ setup: |
   Needs DIABDAT.MPQ from the original Diablo, or spawn.mpq from the shareware version.
   Hellfire also needs hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq.
 source:
-  type: github-release
-  repo: diasurgical/devilutionX
-asset: '*linux-x86_64.appimage'
+  type: github-actions
+  repo: diasurgical/DevilutionX
+  workflow: Linux_x86_64.yml
+  branch: master
+  event: push
+  artifact: devilutionx-x86_64-linux-gnu.appimage
 install:
-  type: file
+  type: extract-one
+  member: '*.appimage'
   dest: ${APPIMAGEDIR}/devilutionx.AppImage

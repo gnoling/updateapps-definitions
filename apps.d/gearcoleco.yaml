@@ -1,13 +1,18 @@
 name: Gearcoleco
 description: ColecoVision emulator
 category: emulators
+notes: |
+  CI builds of the default branch. The ubuntu24.04 artifact: the 26.04 one needs glibc 2.43.
 setup: |
   Needs the ColecoVision BIOS (colecovision.rom, CRC32 3aa93ef3): Emulator > BIOS. ADAM
   software needs the ADAM firmware too.
 source:
-  type: github-release
+  type: github-actions
   repo: drhelius/Gearcoleco
-asset: '*ubuntu*24.04-x64.zip'
+  workflow: Build and Release
+  branch: main
+  event: push
+  artifact_regex: '-desktop-ubuntu24\.04-x64$'
 install:
   type: extract
   dest: ${APPDIR}/gearcoleco

@@ -9,9 +9,12 @@ setup: |
   program looks in the folder it's started in, so give each game its own, such as
   ${APPDIR}/sonic12/sonic1 and sonic2.
 source:
-  type: github-release
+  type: github-actions
   repo: RSDKModding/RSDKv4-Decompilation
-asset: v4-linux.zip
+  workflow: Build RSDKv4
+  branch: main
+  event: push
+  artifact: v4-linux
 install:
   type: extract
   dest: ${APPDIR}/sonic12

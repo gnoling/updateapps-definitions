@@ -2,9 +2,14 @@ name: Ludusavi
 description: Backup and restore tool for PC game save files
 category: tools
 source:
-  type: github-release
+  type: github-actions
   repo: mtkennerly/ludusavi
-asset: '*linux.tar.gz'
+  workflow: Main
+  branch: master
+  event: push
+  artifact_regex: '^ludusavi-.*-linux$'
 install:
   type: extract-one
+  nested: true
+  member: ludusavi
   dest: ${APPDIR}/ludusavi/ludusavi

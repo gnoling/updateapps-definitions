@@ -2,9 +2,13 @@ name: Azahar
 description: An open-source 3DS emulator project based on Citra
 category: emulators
 source:
-  type: github-release
+  type: github-actions
   repo: azahar-emu/azahar
-asset: azahar.AppImage
+  workflow: citra-build
+  branch: master
+  event: push
+  artifact: linux-x86_64-appimage
 install:
-  type: file
+  type: extract-one
+  member: azahar.AppImage
   dest: ${APPDIR}/azahar/azahar.AppImage

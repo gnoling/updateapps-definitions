@@ -10,7 +10,6 @@ setup: |
 source:
   type: github-release
   repo: zolaware/reblue
-  channel: stable
   version_from: tag
 asset: '*x86_64.AppImage'
 install:

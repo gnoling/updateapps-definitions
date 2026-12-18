@@ -1,10 +1,15 @@
 name: Gearboy
 description: Nintendo Game Boy and Game Boy Color emulator
 category: emulators
+notes: |
+  CI builds of the default branch. The ubuntu24.04 artifact: the 26.04 one needs glibc 2.43.
 source:
-  type: github-release
+  type: github-actions
   repo: drhelius/Gearboy
-asset: '*ubuntu*24.04*x64.zip'
+  workflow: Build and Release
+  branch: master
+  event: push
+  artifact_regex: '-desktop-ubuntu24\.04-x64$'
 install:
   type: extract
   dest: ${APPDIR}/gearboy

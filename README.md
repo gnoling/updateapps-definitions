@@ -24,7 +24,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 
 | Definition | Description | Upstream |
 |---|---|---|
-| [ares](apps.d/ares.yaml) | Multi-system retro console emulator | [bmsuseluda/ares-emu-appimage](https://github.com/bmsuseluda/ares-emu-appimage) |
+| [ares](apps.d/ares.yaml) | Multi-system retro console emulator | [pkgforge-dev/ares-emu-appimage](https://github.com/pkgforge-dev/ares-emu-appimage) |
 | [Azahar](apps.d/azahar.yaml) | An open-source 3DS emulator project based on Citra | [azahar-emu/azahar](https://github.com/azahar-emu/azahar) |
 | [Basilisk II](apps.d/basiliskii.yaml) | 68k Macintosh emulator for running classic Mac OS (7.x - 8.1) | [Korkman/macemu-appimage-builder](https://github.com/Korkman/macemu-appimage-builder) |
 | [BigInstinct](apps.d/biginstinct.yaml) | Killer Instinct arcade emulator by Rich Whitehouse | [www.richwhitehouse.com](https://www.richwhitehouse.com/ki/index.php?content=download) |
@@ -34,7 +34,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [bsnes data](apps.d/bsnes-data.yaml) | Game database, shaders and firmware folder for bsnes | [bsnes-emu/bsnes](https://github.com/bsnes-emu/bsnes) |
 | [bsnes](apps.d/bsnes.yaml) | Super Nintendo emulator focused on accuracy | [bsnes-emu/bsnes](https://github.com/bsnes-emu/bsnes) |
 | [Cemu](apps.d/cemu.yaml) | Nintendo Wii U Emulator | [cemu-project/Cemu](https://github.com/cemu-project/Cemu) |
-| [Chiaki-NG](apps.d/chiaki-ng.yaml) | PS4/PS5 Remote Play streaming client | [streetpea/chiaki-ng](https://github.com/streetpea/chiaki-ng) |
+| [Chiaki-NG](apps.d/chiaki-ng.yaml) | PS4/PS5 Remote Play streaming client | [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) |
 | [Citron](apps.d/citron.yaml) | Nintendo Switch emulator | [citron-neo/CI](https://github.com/citron-neo/CI) |
 | [ClownMDEmu](apps.d/clownmdemu.yaml) | Sega Genesis/Mega Drive Emulator | [Clownacy/clownmdemu-frontend](https://github.com/Clownacy/clownmdemu-frontend) |
 | [Delta Patcher](apps.d/deltapatcher.yaml) | Create and apply xdelta binary patches | [marco-calautti/DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher) |
@@ -66,13 +66,13 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Obentou](apps.d/obentou.yaml) | NEC PC Engine / TurboGrafx-16 emulator | [yughias/Obentou](https://github.com/yughias/Obentou) |
 | [PCSX2](apps.d/pcsx2.yaml) | Sony PlayStation 2 Emulator | [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) |
 | [PicoDrive](apps.d/picodrive.yaml) | Sega Mega Drive, Mega-CD and 32X emulator | [notaz/picodrive](https://github.com/notaz/picodrive) |
-| [PocketHLE](apps.d/pockethle.yaml) | High-level Windows Mobile, Pocket PC and Gizmondo emulator | [j92580498-max/PocketHLE](https://github.com/j92580498-max/PocketHLE) |
+| [PocketHLE](apps.d/pockethle.yaml) | High-level Windows Mobile, Pocket PC and Gizmondo emulator | [guizmox/PocketHLE](https://github.com/guizmox/PocketHLE) |
 | [PPSSPP](apps.d/ppsspp.yaml) | Sony PlayStation Portable (PSP) Emulator | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp) |
 | [puNES](apps.d/punes.yaml) | Nintendo Entertainment System Emulator | [punesemu/puNES](https://github.com/punesemu/puNES) |
 | [RMG](apps.d/rmg.yaml) | Rosalie's Mupen GUI - Nintendo 64 emulator frontend | [Rosalie241/RMG](https://github.com/Rosalie241/RMG) |
 | [RPCS3](apps.d/rpcs3.yaml) | Sony PlayStation 3 Emulator | [RPCS3/rpcs3-binaries-linux](https://github.com/RPCS3/rpcs3-binaries-linux) |
-| [Ryujinx (stable)](apps.d/ryujinx-stable-releases.yaml) *(disabled)* | Nintendo Switch emulator | [Ryubing/Stable-Releases](https://github.com/Ryubing/Stable-Releases) |
-| [Ryujinx](apps.d/ryujinx.yaml) *(disabled)* | Nintendo Switch emulator | [Ryubing/Ryujinx](https://github.com/Ryubing/Ryujinx) |
+| [Ryujinx (stable)](apps.d/ryujinx-stable-releases.yaml) *(disabled)* | Nintendo Switch emulator | [projects/Ryubing](https://git.ryujinx.app/projects/Ryubing) |
+| [Ryujinx](apps.d/ryujinx.yaml) *(disabled)* | Nintendo Switch emulator | [Ryubing/Canary](https://git.ryujinx.app/Ryubing/Canary) |
 | [shadPS4 Qt Launcher](apps.d/shadps4qtlauncher.yaml) | Qt launcher for the shadPS4 PlayStation 4 emulator | [shadps4-emu/shadps4-qtlauncher](https://github.com/shadps4-emu/shadps4-qtlauncher) |
 | [shadPS4](apps.d/shadps4.yaml) | Sony PlayStation 4 emulator | [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) |
 | [SharpEmu](apps.d/sharpemu.yaml) | PlayStation 5 emulator | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) |
@@ -87,14 +87,14 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Vita3K](apps.d/vita3k.yaml) | PlayStation Vita Emulator | [Vita3K/Vita3K](https://github.com/Vita3K/Vita3K) |
 | [xemu](apps.d/xemu.yaml) | Original Microsoft Xbox game console emulator | [xemu-project/xemu](https://github.com/xemu-project/xemu) |
 | [Xenia Edge](apps.d/xenia-edge.yaml) | Xbox 360 emulator for Linux | [has207/xenia-edge](https://github.com/has207/xenia-edge) |
-| [Xenia](apps.d/xenia.yaml) | Xbox 360 emulator (canary/development build) | [xenia-canary/xenia-canary-releases](https://github.com/xenia-canary/xenia-canary-releases) |
-| [Ymir](apps.d/ymir.yaml) | Sega Saturn emulator | [StrikerX3/Ymir](https://github.com/StrikerX3/Ymir) |
+| [Xenia](apps.d/xenia.yaml) | Xbox 360 emulator (canary/development build) | [xenia-canary/xenia-canary](https://github.com/xenia-canary/xenia-canary) |
+| [Ymir](apps.d/ymir.yaml) | Sega Saturn emulator | [ymir-emu/Ymir](https://github.com/ymir-emu/Ymir) |
 
 ### Ports and recompilations
 
 | Definition | Description | Upstream |
 |---|---|---|
-| [2 Ship 2 Harkinian](apps.d/2ship2harkinian.yaml) | Native PC port of The Legend of Zelda: Majora's Mask | [HarbourMasters/2ship2harkinian](https://github.com/HarbourMasters/2ship2harkinian) |
+| [2 Ship 2 Harkinian](apps.d/2ship2harkinian.yaml) | Native PC port of The Legend of Zelda: Majora's Mask | [2ship2harkinian/2ship2harkinian](https://github.com/2ship2harkinian/2ship2harkinian) |
 | [Arcade GDX](apps.d/arcadegdx.yaml) | Runs Mario Kart Arcade GP DX on Linux with an emulated cabinet and offline cards | [MrPinguimBr/Arcade-GDX](https://github.com/MrPinguimBr/Arcade-GDX) |
 | [Augustus](apps.d/augustus.yaml) | Enhanced open-source re-implementation of Caesar III | [Keriew/augustus](https://github.com/Keriew/augustus) |
 | [Banjo-Kazooie: Recompiled](apps.d/banjorecompiled.yaml) | PC port of Banjo-Kazooie via N64 static recompilation | [BanjoRecomp/BanjoRecomp](https://github.com/BanjoRecomp/BanjoRecomp) |
@@ -102,20 +102,20 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [CorsixTH (Theme Hospital)](apps.d/corsixth.yaml) | Open-source reimplementation of the Bullfrog game Theme Hospital | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) |
 | [Crash Bandicoot: Recompiled](apps.d/crashbandicoot.yaml) | PC port of Crash Bandicoot (NTSC-U, SCUS-94900) via RecompOne PS1 recompilation — needs your own .cue/.bin | [Matteo842/CrashBandicoot-Launcher](https://github.com/Matteo842/CrashBandicoot-Launcher) |
 | [Dethrace](apps.d/dethrace.yaml) | Reverse-engineered Carmageddon (1997) engine — needs the original DATA folder here | [dethrace-labs/dethrace](https://github.com/dethrace-labs/dethrace) |
-| [DevilutionX (Diablo)](apps.d/devilutionx.yaml) | Open-source reimplementation of Diablo 1 and Hellfire | [diasurgical/devilutionX](https://github.com/diasurgical/devilutionX) |
+| [DevilutionX (Diablo)](apps.d/devilutionx.yaml) | Open-source reimplementation of Diablo 1 and Hellfire | [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) |
 | [Dinosaur Planet: Recompiled](apps.d/dinosaurplanetrecompiled.yaml) | PC port of the unreleased N64 game Dinosaur Planet | [DinosaurPlanetRecomp/dino-recomp](https://github.com/DinosaurPlanetRecomp/dino-recomp) |
 | [Donkey Kong 64: Recompiled](apps.d/dk64recompiled.yaml) | PC port of Donkey Kong 64 via N64 static recompilation | [Rainchus/Donkey-Kong-64-Recompiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) |
-| [DREAMM](apps.d/dreamm.yaml) | DOS Retro-Engine Emulator for Aaron Giles' Multi-Media games (LucasArts adventure runtime) | [dreamm.aarongiles.com](https://dreamm.aarongiles.com/) |
-| [DSDA-Doom](apps.d/dsda-doom.yaml) | Doom source port focused on speedrunning, demos, and accurate replays | [kraflab/dsda-doom](https://github.com/kraflab/dsda-doom) |
+| [DREAMM](apps.d/dreamm.yaml) | DOS Retro-Engine Emulator for Aaron Giles' Multi-Media games (LucasArts adventure runtime) | Lua, [dreamm.aarongiles.com](https://dreamm.aarongiles.com/beta/) |
+| [DSDA-Doom](apps.d/dsda-doom.yaml) | Doom source port focused on speedrunning, demos, and accurate replays | [dsda-org/dsda-doom](https://github.com/dsda-org/dsda-doom) |
 | [Duke Nukem: Zero Hour Recompiled](apps.d/dnzh.yaml) | PC port of Duke Nukem: Zero Hour via N64 static recompilation | [dnzh-overclocked.com](https://dnzh-overclocked.com/) |
-| [Dusk (Twilight Princess)](apps.d/dusk.yaml) | Open-source PC port of The Legend of Zelda: Twilight Princess | [TwilitRealm/dusk](https://github.com/TwilitRealm/dusk) |
+| [Dusk (Twilight Princess)](apps.d/dusk.yaml) | Open-source PC port of The Legend of Zelda: Twilight Princess | [TwilitRealm/dusklight](https://github.com/TwilitRealm/dusklight) |
 | [Earthworm Jim HD Recompiled](apps.d/earthwormjimhd.yaml) | Native PC port of the Xbox Live Arcade Earthworm Jim HD via static recompilation | [TekRantGaming/earthworm-jim-hd-recompiled](https://github.com/TekRantGaming/earthworm-jim-hd-recompiled) |
 | [Ghost Ship](apps.d/ghostship.yaml) | Native PC port of Super Mario 64 | [HarbourMasters/Ghostship](https://github.com/HarbourMasters/Ghostship) |
 | [Golden Balloon](apps.d/golden-balloon.yaml) | A native port of the 1997 Nintendo 64 kart racer, Diddy Kong Racing | [akratch/goldenballoon](https://github.com/akratch/goldenballoon) |
 | [Harvest Moon 64: Recompiled](apps.d/harvestmoon64.yaml) | PC port of Harvest Moon 64 via N64 static recompilation | [HarvestMoon64Recomp/HarvestMoon64Recomp](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp) |
 | [Heroes of Might and Magic II (fheroes2)](apps.d/fheroes2.yaml) | Open-source reimplementation of Heroes of Might and Magic II | [ihhub/fheroes2](https://github.com/ihhub/fheroes2) |
 | [Ironwail](apps.d/ironwail.yaml) | High-performance Quake source port for modern hardware and large maps | [andrei-drexler/ironwail](https://github.com/andrei-drexler/ironwail) |
-| [Kameo: Elements of Power (RePowered)](apps.d/kameo.yaml) | PC port of the Xbox 360 game Kameo: Elements of Power (vanilla build - the TU build renders black) | [birabittoh/KameoRePowered](https://github.com/birabittoh/KameoRePowered) |
+| [Kameo: Elements of Power (RePowered)](apps.d/kameo.yaml) | PC port of the Xbox 360 game Kameo: Elements of Power (vanilla build - the TU build renders black) | [MaxDeadBear/KameoRePowered](https://github.com/MaxDeadBear/KameoRePowered) |
 | [Kirby's Return to Dream Land: Recompiled](apps.d/kirbywiirecomp.yaml) | PC port of Kirby's Return to Dream Land via Wii recompilation (ModernGekko) | [ExpansionPak/ModernGekko](https://github.com/ExpansionPak/ModernGekko) |
 | [Lighthouse (Banjo-Kazooie)](apps.d/lighthouse.yaml) | Harbour Masters native PC port of Banjo-Kazooie | [HarbourMasters/Lighthouse](https://github.com/HarbourMasters/Lighthouse) |
 | [Lost Odyssey Recomp](apps.d/lostodysseyrecomp.yaml) | Experimental native PC port of Lost Odyssey using static recompilation | [freefrank/LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp) |
@@ -131,7 +131,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [OpenRA - Tiberian Dawn](apps.d/openra-tiberian-dawn.yaml) | Open-source remake of Command & Conquer: Tiberian Dawn | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
 | [OpenRCT2](apps.d/openrct2.yaml) | Open-source reimplementation of RollerCoaster Tycoon 2 | [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) |
 | [OpenTDU](apps.d/opentdu.yaml) | Open-source reimplementation of Test Drive Unlimited (overlay for an existing install) | [opentestdriveunlimited/OpenTestDriveUnlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) |
-| [OpenTTD](apps.d/openttd.yaml) | Open-source reimplementation of Transport Tycoon Deluxe | [cdn.openttd.org](https://cdn.openttd.org/openttd-releases/latest.yaml) |
+| [OpenTTD](apps.d/openttd.yaml) | Open-source reimplementation of Transport Tycoon Deluxe | [cdn.openttd.org](https://cdn.openttd.org/openttd-nightlies/latest.yaml) |
 | [PaperBoat](apps.d/paperboat.yaml) | Native PC port of Paper Mario 64 | [HarbourMasters/PaperBoat](https://github.com/HarbourMasters/PaperBoat) |
 | [Perfect Dark](apps.d/pd.yaml) | Modern native PC port of Perfect Dark, decompiled from the N64 original | [perfect-dark-pc-port/perfect_dark](https://github.com/perfect-dark-pc-port/perfect_dark) |
 | [PsyDoom](apps.d/psydoom.yaml) | Reverse-engineered PC port of PlayStation Doom and Final Doom | [BodbDearg/PsyDoom](https://github.com/BodbDearg/PsyDoom) |
@@ -176,9 +176,9 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [DOSBox Pure Unleashed](apps.d/dosbox-pure.yaml) | Standalone DOSBox Pure build for running DOS games and applications | [schelling/dosbox-pure-unleashed](https://codeberg.org/schelling/dosbox-pure-unleashed) |
 | [DOSBox Staging](apps.d/dosbox-staging.yaml) | Modern continuation of DOSBox with advanced features | [dosbox-staging/dosbox-staging](https://github.com/dosbox-staging/dosbox-staging) |
 | [Heroic Games Launcher](apps.d/heroicgamelauncher.yaml) | An alternative GOG and Epic Games Launcher for Linux, Windows and macOS | [Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) |
-| [Inkscape](apps.d/inkscape.yaml) | Professional vector graphics editor (SVG) | [inkscape.org](https://inkscape.org/release/all/gnulinux/appimage/) |
+| [Inkscape](apps.d/inkscape.yaml) | Professional vector graphics editor (SVG) | Lua, [gitlab.com](https://gitlab.com/api/v4/projects/inkscape%2Finkscape/) |
 | [Joplin](apps.d/joplin.yaml) | Open-source note-taking and to-do app with sync | [laurent22/joplin](https://github.com/laurent22/joplin) |
-| [Krita](apps.d/krita.yaml) | Professional free and open source digital painting program | [krita.org](https://krita.org/en/download/) |
+| [Krita](apps.d/krita.yaml) | Professional free and open source digital painting program | [cdn.kde.org](https://cdn.kde.org/ci-builds/graphics/krita/master/linux/) |
 | [LosslessCut](apps.d/losslesscut.yaml) | Lossless video and audio editor for trimming and cutting media files | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) |
 | [Ludusavi](apps.d/ludusavi.yaml) | Backup and restore tool for PC game save files | [mtkennerly/ludusavi](https://github.com/mtkennerly/ludusavi) |
 | [Obsidian](apps.d/obsidian.yaml) | Markdown-based knowledge base / note-taking app | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) |
@@ -186,7 +186,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [SCSKiller](apps.d/scskiller.yaml) | Compiles games' shaders into the GPU driver's cache ahead of time to stop shader stutter | [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) |
 | [Spotifast](apps.d/spotifast.yaml) | Native Spotify client with local playback and Spotify Connect | [crmne/spotifast](https://github.com/crmne/spotifast) |
 | [spotifyd](apps.d/spotifyd.yaml) | Spotify Connect daemon | [Spotifyd/spotifyd](https://github.com/Spotifyd/spotifyd) |
-| [WinBoat](apps.d/winboat.yaml) | Windows application compatibility and launcher tool | [TibixDev/winboat](https://github.com/TibixDev/winboat) |
+| [WinBoat](apps.d/winboat.yaml) | Windows application compatibility and launcher tool | [winboat-org/winboat](https://github.com/winboat-org/winboat) |
 | [XnView MP](apps.d/xnviewmp.yaml) | Image viewer, browser and converter | [download.xnview.com](https://download.xnview.com/versions/XnView_MP/?C=M;O=A) |
 
 ## Contribute

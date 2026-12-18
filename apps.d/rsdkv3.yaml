@@ -9,9 +9,12 @@ desktop:
 setup: |
   Needs Data.rsdk from your own copy of Sonic CD, in ${APPDIR}/soniccd.
 source:
-  type: github-release
+  type: github-actions
   repo: RSDKModding/RSDKv3-Decompilation
-asset: v3-linux.zip
+  workflow: Build RSDKv3
+  branch: master
+  event: push
+  artifact: v3-linux
 install:
   type: extract
   dest: ${APPDIR}/soniccd

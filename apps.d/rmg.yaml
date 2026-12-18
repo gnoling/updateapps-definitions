@@ -2,8 +2,13 @@ name: RMG
 description: Rosalie's Mupen GUI - Nintendo 64 emulator frontend
 category: emulators
 source:
-  type: github-release
+  type: github-actions
   repo: Rosalie241/RMG
+  workflow: RMG
+  branch: master
+  event: push
+  artifact_regex: '^RMG-Portable-Linux64-'
 install:
-  type: file
+  type: extract-one
+  member: '*.AppImage'
   dest: ${APPIMAGEDIR}/RMG.AppImage

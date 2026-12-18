@@ -1,6 +1,8 @@
 name: Sonic 3 A.I.R.
 description: 'Sonic 3: Angel Island Revisited - enhanced PC port of Sonic 3 & Knuckles'
 category: ports
+notes: |
+  Test builds when they include Linux (skip_unmatched); some are Windows-only.
 desktop:
   icon: 'data/icon.png'
 setup: |
@@ -9,7 +11,7 @@ setup: |
 source:
   type: github-release
   repo: Eukaryot/sonic3air
-  channel: stable
+  skip_unmatched: true
   version_from: tag
 asset: sonic3air_game.tar.gz
 install:
