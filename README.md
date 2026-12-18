@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-153 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+154 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -167,6 +167,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 |---|---|---|
 | [86Box ROMs](apps.d/86box-roms.yaml) | Machine, video, disk controller and network card ROMs needed by 86Box | [api.github.com](https://api.github.com/repos/86Box/roms/commits/master) |
 | [86Box](apps.d/86box.yaml) | Emulator of classic IBM PC compatibles and DOS-era hardware | [86Box/86Box](https://github.com/86Box/86Box) |
+| [Audacious](apps.d/audacious.yaml) | Lightweight music player with Winamp skins and a large set of plugins | [audacious-media-player/audacious](https://github.com/audacious-media-player/audacious) |
 | [Avidemux](apps.d/avidemux.yaml) | Video editor (nightly build) | [www.avidemux.org](https://www.avidemux.org/nightly/appImage/) |
 | [Bforartists](apps.d/bforartists.yaml) | A fork of Blender focused on improved usability and user interface | [Bforartists/Bforartists](https://github.com/Bforartists/Bforartists) |
 | [ComicTagger](apps.d/comictagger.yaml) | Comic book metadata tagging and management tool | [comictagger/comictagger](https://github.com/comictagger/comictagger) |

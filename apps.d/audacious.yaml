@@ -1,0 +1,57 @@
+name: Audacious
+description: Lightweight music player with Winamp skins and a large set of plugins
+category: tools
+homepage: https://audacious-media-player.org/
+notes: |
+  Built from the release tags of both repositories: audacious, then audacious-plugins at
+  the matching tag, which steps clone into plugins/ inside the work tree. Both install
+  into inst/ there and that is copied into dest; Audacious finds its data and plugins
+  relative to its own binary, and the RPATH lets it find its libraries.
+  Plugins whose libraries are missing are left out without an error, so needs: lists
+  every plugin's -dev package. Ampache (needs ampache_browser, not packaged) and Stream
+  Tuner (experimental, off upstream) aren't built.
+  Installs overlay, so files a release drops stay in dest.
+desktop:
+  exec: bin/audacious
+  args: '%U'
+  icon: share/icons/hicolor/scalable/apps/audacious.svg
+  categories: AudioVideo;Audio;Player;
+  generic_name: Music Player
+  keywords: [music, audio, player, playlist, winamp, skins]
+source:
+  type: git
+  url: https://github.com/audacious-media-player/audacious
+  tag: 'audacious-*'
+  exclude_regex: 'beta|rc|pre'
+install:
+  type: build
+  dest: ${APPDIR}/audacious
+  steps:
+    - rm -rf inst
+    - LDFLAGS='-Wl,--disable-new-dtags,-rpath,$ORIGIN/../lib' meson setup --reconfigure build --prefix="$SRC/inst" --libdir=lib --buildtype=release -Dlibarchive=true
+    - meson install -C build --quiet
+    - |
+      tag="audacious-plugins-${VERSION#audacious-}"
+      if [ -d plugins/.git ]; then
+        git -C plugins fetch --quiet --tags origin
+      else
+        git clone --quiet --no-checkout https://github.com/audacious-media-player/audacious-plugins plugins
+      fi
+      git -C plugins checkout --quiet --force --detach "refs/tags/$tag"
+    - cd plugins && PKG_CONFIG_PATH="$SRC/inst/lib/pkgconfig" meson setup --reconfigure build --prefix="$SRC/inst" --libdir=lib --buildtype=release
+    - meson install -C plugins/build --quiet
+  artifacts: [inst/bin, inst/lib, inst/share]
+  needs:
+    commands: [meson, ninja, c++, pkg-config, msgfmt, git]
+    pkg-config: [glib-2.0, gtk+-3.0, Qt6Widgets, Qt6Multimedia, Qt6Svg, libarchive]
+    apt: [meson, ninja-build, g++, pkg-config, gettext, libglib2.0-dev, libgtk-3-dev,
+          qt6-base-dev, qt6-multimedia-dev, qt6-svg-dev, libarchive-dev, libdbus-1-dev,
+          libasound2-dev, libfaad-dev, libflac-dev, libfluidsynth-dev, libjack-jackd2-dev,
+          libjson-glib-dev, libmp3lame-dev, libavcodec-dev, libavformat-dev, libbs2b-dev,
+          libcddb2-dev, libcdio-dev, libcdio-cdda-dev, libcue-dev, libcurl4-gnutls-dev,
+          libmms-dev, libmodplug-dev, libmpg123-dev, libnotify-dev, libopenmpt-dev,
+          libpipewire-0.3-dev, libpulse-dev, libsidplayfp-dev, libxml2-dev, liblirc-dev,
+          libneon27-gnutls-dev, libogg-dev, libopusfile-dev, libsamplerate0-dev,
+          libsndfile1-dev, libsndio-dev, libsoxr-dev, libvorbis-dev, libwavpack-dev,
+          libx11-dev, libxcomposite-dev, libxrender-dev, zlib1g-dev, libgl-dev,
+          libadplug-dev]
