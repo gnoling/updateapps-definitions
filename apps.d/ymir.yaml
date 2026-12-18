@@ -6,7 +6,7 @@ setup: |
   picks the one for the disc's region.
 source:
   type: github-release
-  repo: StrikerX3/Ymir
+  repo: ymir-emu/Ymir
 asset: 'ymir-linux-x86_64-AVX2-*.tar.xz'
 install:
   type: extract

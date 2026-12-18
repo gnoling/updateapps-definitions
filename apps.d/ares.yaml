@@ -6,7 +6,7 @@ setup: |
   CD, Saturn) and a few others need a BIOS: set them under Settings > Firmware.
 source:
   type: github-release
-  repo: bmsuseluda/ares-emu-appimage
+  repo: pkgforge-dev/ares-emu-appimage
 asset: '*x86_64.AppImage'
 install:
   type: file

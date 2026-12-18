@@ -5,9 +5,12 @@ setup: |
   Needs your own Majora's Mask ROM: put it in ${APPDIR}/2ship2harkinian. Check that it's a
   supported dump at https://2ship.equipment/.
 source:
-  type: github-release
-  repo: HarbourMasters/2ship2harkinian
-asset: '*Linux.zip'
+  type: github-actions
+  repo: 2ship2harkinian/2ship2harkinian
+  workflow: generate-builds
+  branch: develop
+  event: push
+  artifact: 2ship-linux
 install:
   type: extract
   dest: ${APPDIR}/2ship2harkinian

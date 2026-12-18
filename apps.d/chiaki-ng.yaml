@@ -5,7 +5,7 @@ setup: |
   Needs a PS4 or PS5 with Remote Play turned on. Register the console on the first start.
 source:
   type: github-release
-  repo: streetpea/chiaki-ng
+  repo: chiaki-ng/chiaki-ng
 asset: chiaki-ng.AppImage_x86_64
 install:
   type: file

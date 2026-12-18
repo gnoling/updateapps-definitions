@@ -9,7 +9,7 @@ setup: |
   assets kameo.iso
 source:
   type: github-release
-  repo: birabittoh/KameoRePowered
+  repo: MaxDeadBear/KameoRePowered
 asset: 'kameorepowered-v*-linux-x64.tar.gz'
 install:
   type: extract

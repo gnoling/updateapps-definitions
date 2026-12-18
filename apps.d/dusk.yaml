@@ -6,7 +6,7 @@ setup: |
   one.
 source:
   type: github-release
-  repo: TwilitRealm/dusk
+  repo: TwilitRealm/dusklight
 asset: '*x86_64.AppImage'
 install:
   type: file
