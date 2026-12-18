@@ -1,13 +1,30 @@
 name: Spaghetti Kart
 description: Native PC port of Mario Kart 64
 category: ports
+notes: |
+  Built from source: upstream's CI AppImages need glibc 2.43 or have stopped. Installs what
+  the AppImage carries beside its binary (spaghetti.o2r, config.yml, meta, yamls); run it
+  from its folder, where it keeps saves and the ROM's .o2r. Ubuntu splits libzip's tools
+  (zipcmp, zipmerge, ziptool) into their own packages, and libzip's CMake config requires
+  them.
 setup: |
   Needs your own Mario Kart 64 ROM, US version only, as .z64. It asks on the first start.
 source:
-  type: github-release
-  repo: HarbourMasters/SpaghettiKart
-asset: '*linux.zip'
+  type: git
+  url: https://github.com/HarbourMasters/SpaghettiKart
+  branch: main
+  submodules: true
 install:
-  type: extract
+  type: build
   dest: ${APPDIR}/spaghettikart
-  executables: [spaghetti.appimage]
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+    - ninja -C build GenerateO2R
+    - ninja -C build
+  artifacts: [build/Spaghettify, build/spaghetti.o2r, config.yml, meta, yamls]
+  needs:
+    commands: [cmake, ninja, c++, zipcmp, zipmerge, ziptool]
+    pkg-config: [sdl2, SDL2_net, libpng, libzip, tinyxml2, spdlog, fmt, nlohmann_json, vorbis, ogg, gl, zlib]
+    apt: [cmake, ninja-build, g++, libsdl2-dev, libsdl2-net-dev, libpng-dev, libzip-dev, zipcmp,
+          zipmerge, ziptool, nlohmann-json3-dev, libtinyxml2-dev, libspdlog-dev, libfmt-dev,
+          libboost-dev, libopengl-dev, libogg-dev, libvorbis-dev, zlib1g-dev, libbz2-dev]

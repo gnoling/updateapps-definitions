@@ -2,20 +2,30 @@ name: Starship
 description: Native PC port of Star Fox 64
 category: ports
 notes: |
-  Tracks releases: upstream's nightly CI (GenerateBuilds) has failed on main since June
-  2026 and older artifacts have expired. The newest release (v2.0.0) predates the last
-  nightly, so mark-current first if a nightly is installed. To go back to nightlies:
-    source: {type: github-actions, repo: HarbourMasters/Starship, workflow: GenerateBuilds,
-             branch: main, artifact: Starship-linux}
+  Built from source: upstream's CI AppImages need glibc 2.43 or have stopped. Installs what
+  the AppImage carries beside its binary (starship.o2r; config.yml and assets from the
+  release zip); run it from its folder, where it keeps saves and the ROM's .o2r. Ubuntu
+  splits libzip's tools (zipcmp, zipmerge, ziptool) into their own packages, and libzip's
+  CMake config requires them.
 setup: |
   Needs your own Star Fox 64 ROM, US 1.0 or 1.1, as .z64. A European or Japanese ROM can
   be added for its voices.
 source:
-  type: github-release
-  repo: HarbourMasters/Starship
-  channel: stable
-asset: '*-Linux.zip'
+  type: git
+  url: https://github.com/HarbourMasters/Starship
+  branch: main
+  submodules: true
 install:
-  type: extract
+  type: build
   dest: ${APPDIR}/starship
-  executables: [starship.appimage]
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release
+    - ninja -C build GeneratePortO2R
+    - ninja -C build
+  artifacts: [build/Starship, build/starship.o2r, build/gamecontrollerdb.txt, config.yml, assets]
+  needs:
+    commands: [cmake, ninja, c++, zipcmp, zipmerge, ziptool]
+    pkg-config: [sdl2, SDL2_net, libpng, libzip, tinyxml2, spdlog, fmt, nlohmann_json, vorbis, ogg, gl, zlib]
+    apt: [cmake, ninja-build, g++, libsdl2-dev, libsdl2-net-dev, libpng-dev, libzip-dev, zipcmp,
+          zipmerge, ziptool, nlohmann-json3-dev, libtinyxml2-dev, libspdlog-dev, libfmt-dev,
+          libboost-dev, libopengl-dev, libogg-dev, libvorbis-dev, zlib1g-dev, libbz2-dev]

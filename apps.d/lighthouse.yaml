@@ -1,15 +1,33 @@
 name: Lighthouse (Banjo-Kazooie)
 description: Harbour Masters native PC port of Banjo-Kazooie
 category: ports
+notes: |
+  Built from source: upstream's CI AppImages need glibc 2.43. Installs what the AppImage
+  carries beside its binary (lighthouse.o2r, config.yml, assets, gamecontrollerdb.txt); run
+  it from its folder, where it keeps saves and the ROM's .o2r. Ubuntu splits libzip's tools
+  (zipcmp, zipmerge, ziptool) into their own packages, and libzip's CMake config requires
+  them.
 desktop:
   generic_name: Banjo-Kazooie Port
   keywords: [lighthouse, banjo, kazooie, harbourmasters, n64, port]
 setup: |
   Needs your own Banjo-Kazooie ROM as .z64: US 1.0 or 1.1, Japanese or European.
 source:
-  type: github-release
-  repo: HarbourMasters/Lighthouse
-asset: '*.appimage'
+  type: git
+  url: https://github.com/HarbourMasters/Lighthouse
+  branch: develop
+  submodules: true
 install:
-  type: file
-  dest: ${APPDIR}/lighthouse/lighthouse.appimage
+  type: build
+  dest: ${APPDIR}/lighthouse
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release
+    - ninja -C build GeneratePortO2R
+    - ninja -C build
+  artifacts: [build/Lighthouse, build/lighthouse.o2r, build/config.yml, build/gamecontrollerdb.txt, assets]
+  needs:
+    commands: [cmake, ninja, c++, zipcmp, zipmerge, ziptool]
+    pkg-config: [sdl2, SDL2_net, libpng, libzip, tinyxml2, spdlog, fmt, nlohmann_json, vorbis, ogg, gl, zlib]
+    apt: [cmake, ninja-build, g++, libsdl2-dev, libsdl2-net-dev, libpng-dev, libzip-dev, zipcmp,
+          zipmerge, ziptool, nlohmann-json3-dev, libtinyxml2-dev, libspdlog-dev, libfmt-dev,
+          libboost-dev, libopengl-dev, libogg-dev, libvorbis-dev, zlib1g-dev, libbz2-dev]

@@ -1,16 +1,33 @@
 name: PaperBoat
 description: Native PC port of Paper Mario 64
 category: ports
+notes: |
+  Built from source: upstream's CI AppImages need glibc 2.43. Installs what the AppImage
+  carries beside its binary (paperboat.o2r, config.yml, assets); run it from its folder,
+  where it keeps saves and the ROM's .o2r. Ubuntu splits libzip's tools (zipcmp, zipmerge,
+  ziptool) into their own packages, and libzip's CMake config requires them.
+  Needs gcc 14: the build passes -Wreturn-mismatch, which gcc 13 and clang 18 reject.
 desktop:
   keywords: [paper, mario, '64', paperboat, harbourmasters, port, n64]
 setup: |
   Needs your own Paper Mario ROM, US version, in ${APPDIR}/paperboat. Checker:
   https://paperboat.equipment/
 source:
-  type: github-release
-  repo: HarbourMasters/PaperBoat
-asset: '*Linux.zip'
+  type: git
+  url: https://github.com/HarbourMasters/PaperBoat
+  branch: develop
+  submodules: true
 install:
-  type: extract
+  type: build
   dest: ${APPDIR}/paperboat
-  executables: [Paperboat.AppImage]
+  steps:
+    - cmake --preset ninja-release -DCMAKE_C_COMPILER=gcc-14 -DCMAKE_CXX_COMPILER=g++-14
+    - cmake --build build/ninja-release
+  artifacts: [build/ninja-release/Paperboat, build/ninja-release/paperboat.o2r, config.yml, assets]
+  needs:
+    commands: [cmake, ninja, gcc-14, g++-14, zipcmp, zipmerge, ziptool]
+    pkg-config: [sdl2, SDL2_net, libpng, libzip, tinyxml2, spdlog, fmt, nlohmann_json, vorbis, ogg, gl, zlib, vulkan, shaderc]
+    apt: [cmake, ninja-build, gcc-14, g++-14, libvulkan-dev, libshaderc-dev, glslang-dev,
+          spirv-tools, libsdl2-dev, libsdl2-net-dev, libpng-dev, libzip-dev, zipcmp, zipmerge,
+          ziptool, nlohmann-json3-dev, libtinyxml2-dev, libspdlog-dev, libfmt-dev, libboost-dev,
+          libopengl-dev, libogg-dev, libvorbis-dev, zlib1g-dev, libbz2-dev]
