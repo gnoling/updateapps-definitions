@@ -8,8 +8,8 @@ notes: |
   CMAKE_POLICY_VERSION_MINIMUM lets CMake 4 read 24.04's OpenAL config file.
   The binary looks for roms/ beside itself, as the AppImage did.
 setup: |
-  Needs the 86Box ROM set: download https://github.com/86Box/roms and put it in
-  ${APPDIR}/86Box/roms.
+  Needs the 86Box ROM set in ${APPDIR}/86Box/roms: enable the 86box-roms definition, which
+  keeps it current.
 source:
   type: git
   url: https://github.com/86Box/86Box
