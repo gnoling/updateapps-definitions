@@ -125,7 +125,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Open Fodder](apps.d/openfodder.yaml) *(disabled)* | Open-source reimplementation of Cannon Fodder | [OpenFodder/openfodder](https://github.com/OpenFodder/openfodder) |
 | [OpenGOAL Launcher](apps.d/open-goal-launcher.yaml) | Launcher for OpenGOAL - the Jak and Daxter PC port project | [open-goal/launcher](https://github.com/open-goal/launcher) |
 | [OpenGP](apps.d/opengp.yaml) | Native PC port of Mario Kart Arcade GP and GP 2 via static recompilation | [OpenGP-dev/OpenGP](https://github.com/OpenGP-dev/OpenGP) |
-| [OpenMW](apps.d/openmw.yaml) | Open-source reimplementation of The Elder Scrolls III: Morrowind | [OpenMW/openmw](https://github.com/OpenMW/openmw) |
+| [OpenMW](apps.d/openmw.yaml) | Open-source reimplementation of The Elder Scrolls III: Morrowind | Lua, [gitlab.com](https://gitlab.com/api/v4/projects/OpenMW%2Fopenmw/) |
 | [OpenRA - Dune 2000](apps.d/openra-dune-2000.yaml) | Open-source remake of Dune 2000 using the OpenRA engine | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
 | [OpenRA - Red Alert](apps.d/openra-red-alert.yaml) | Open-source remake of Command & Conquer: Red Alert | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
 | [OpenRA - Tiberian Dawn](apps.d/openra-tiberian-dawn.yaml) | Open-source remake of Command & Conquer: Tiberian Dawn | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |

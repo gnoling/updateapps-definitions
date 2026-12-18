@@ -2,15 +2,23 @@ name: RuneScape Classic
 description: RuneScape Classic client in C — self-contained, connects to community servers
 category: ports
 notes: |
-  Self-contained: bundles its own cache/, connects to community RSC servers. No game data needed.
+  Built from source: the last release is from 2021. Self-contained: it reads cache/ from its
+  folder (run it from there) and connects to community RSC servers; no game data needed.
+  Software renderer and SDL2, as the release.
 desktop:
   generic_name: RSC Client
   keywords: [runescape, classic, rsc, mudclient, mmo, jagex]
 source:
-  type: github-release
-  repo: 2003scape/rsc-c
-asset: mudclient177-linux-x86_64.tar.gz
+  type: git
+  url: https://github.com/2003scape/rsc-c
+  branch: master
 install:
-  type: extract
+  type: build
   dest: ${APPDIR}/rsc-c
-  executables: [mudclient]
+  steps:
+    - make DEBUG=0 -j"$JOBS" mudclient
+  artifacts: [mudclient, cache]
+  needs:
+    commands: [make, cc, sdl2-config, pkg-config]
+    pkg-config: [sdl2, glew, libcrypto]
+    apt: [make, gcc, libsdl2-dev, libglew-dev, libssl-dev]

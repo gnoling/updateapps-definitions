@@ -1,11 +1,25 @@
 name: puNES
 description: Nintendo Entertainment System Emulator
 category: emulators
+notes: |
+  Built from source: releases are years apart and CI uploads nothing. Portable mode is off,
+  as in upstream's AppImage, so settings stay in ~/.config/puNES.
 setup: |
   Only Famicom Disk System games need a BIOS, disksys.rom.
 source:
-  type: github-release
-  repo: punesemu/puNES
+  type: git
+  url: https://github.com/punesemu/puNES
+  branch: master
 install:
-  type: file
-  dest: ${APPIMAGEDIR}/puNES.AppImage
+  type: build
+  dest: ${APPDIR}/punes
+  steps:
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DENABLE_RELEASE=ON -DENABLE_FFMPEG=ON -DDISABLE_PORTABLE_MODE=ON
+    - ninja -C build
+  artifacts: [build/src/punes]
+  needs:
+    commands: [cmake, ninja, c++]
+    pkg-config: [Qt6Widgets, Qt6Svg, Qt6Network, x11, xrandr, alsa, libudev, gl, libavformat, libavcodec, libswresample, libswscale]
+    apt: [cmake, ninja-build, g++, qt6-base-dev, qt6-base-dev-tools, qt6-tools-dev, qt6-tools-dev-tools,
+          qt6-l10n-tools, qt6-svg-dev, libx11-dev, libxrandr-dev, libasound2-dev, libudev-dev,
+          libglvnd-dev, libavformat-dev, libavcodec-dev, libswresample-dev, libswscale-dev]
