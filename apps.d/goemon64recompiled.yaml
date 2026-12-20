@@ -2,17 +2,51 @@ name: 'Mystical Ninja Starring Goemon: Recompiled'
 description: PC port of Mystical Ninja Starring Goemon via N64 static recompilation
 category: ports
 notes: |
-  Tracks releases: CI runs are rare and artifacts expire after 90 days.
+  Built from source: the last release is from January, CI runs are rare and their artifacts
+  expire. The build recompiles the game from your ROM: it decompresses it with the decomp's
+  rommy.py (lib/mnsg; lzkn64 comes from PyPI into a venv in the work tree), builds the
+  N64Recomp commit upstream's CI pins, then the game with clang (the patches target MIPS).
+  The ROM is taken from the app folder, else from the copy the game keeps in its config
+  folder. Run it from its folder: it finds assets there.
 desktop:
   generic_name: Mystical Ninja Starring Goemon Port
   keywords: [goemon, mysticalninja, recomp, recompiled, n64, port]
 setup: |
-  Needs your own Mystical Ninja Starring Goemon ROM, US version only. Pick it in the main
-  menu.
+  Needs your own Mystical Ninja Starring Goemon ROM, US version only, to build: put it in
+  the app folder as mnsg.us.z64 (big-endian) before the first install. Pick it again in the
+  main menu.
 source:
-  type: github-release
-  repo: klorfmorf/Goemon64Recomp
-asset: Goemon64Recompiled-AppImage-X64-Release.zip
+  type: git
+  url: https://github.com/klorfmorf/Goemon64Recomp
+  branch: dev
+  submodules: true
 install:
-  type: extract-one
-  dest: ${APPIMAGEDIR}/Goemon64Recompiled.AppImage
+  type: build
+  dest: ${APPDIR}/Goemon64Recompiled
+  steps:
+    - |
+      for rom in "$DEST/mnsg.us.z64" "${XDG_CONFIG_HOME:-$HOME/.config}/Goemon64Recompiled/mnsg.us.z64"; do
+        [ -f "$rom" ] && break
+      done
+      echo "df8083a54296b8c151917c5333e1c85f014a2a66  $rom" | sha1sum --check --quiet --status ||
+        { echo "no US ROM: put it in $DEST as mnsg.us.z64"; exit 1; }
+      { [ -x .tools/venv/bin/python ] || python3 -m venv .tools/venv; } &&
+        .tools/venv/bin/pip install --quiet --disable-pip-version-check lzkn64 pyyaml &&
+        .tools/venv/bin/python -I lib/mnsg/tools/rommy.py decompress -i "$rom" -o mnsg.z64 -m .tools/mnsg.yaml > /dev/null
+    - |
+      commit=$(sed -n "/N64RECOMP_COMMIT:/,/default:/s/.*default: '\(.*\)'/\1/p" .github/workflows/validate.yml)
+      [ -n "$commit" ] || { echo "no N64RECOMP_COMMIT in validate.yml"; exit 1; }
+      [ -d .tools/N64Recomp/.git ] || git clone --quiet --no-checkout https://github.com/Mr-Wiseguy/N64Recomp .tools/N64Recomp || exit 1
+      cd .tools/N64Recomp && git fetch --quiet origin && git checkout --quiet --force --detach "$commit" &&
+        git submodule update --quiet --init --recursive
+    - cmake -G Ninja -S .tools/N64Recomp -B .tools/N64Recomp/build -DCMAKE_BUILD_TYPE=Release
+    - ninja -C .tools/N64Recomp/build N64RecompCLI RSPRecomp
+    - cp .tools/N64Recomp/build/N64Recomp .tools/N64Recomp/build/RSPRecomp .
+    - ./N64Recomp mnsg.toml && ./RSPRecomp aspMain.toml
+    - cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -DPATCHES_C_COMPILER=clang -DPATCHES_LD=ld.lld
+    - ninja -C build Goemon64Recompiled
+  artifacts: [build/Goemon64Recompiled, assets, recompcontrollerdb.txt]
+  needs:
+    commands: [cmake, ninja, make, clang, clang++, ld.lld, python3, sha1sum]
+    pkg-config: [sdl2, gtk+-3.0]
+    apt: [cmake, ninja-build, make, clang, lld, python3-venv, libsdl2-dev, libgtk-3-dev]

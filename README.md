@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-154 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+152 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -126,9 +126,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [OpenGOAL Launcher](apps.d/open-goal-launcher.yaml) | Launcher for OpenGOAL - the Jak and Daxter PC port project | [open-goal/launcher](https://github.com/open-goal/launcher) |
 | [OpenGP](apps.d/opengp.yaml) | Native PC port of Mario Kart Arcade GP and GP 2 via static recompilation | [OpenGP-dev/OpenGP](https://github.com/OpenGP-dev/OpenGP) |
 | [OpenMW](apps.d/openmw.yaml) | Open-source reimplementation of The Elder Scrolls III: Morrowind | Lua, [gitlab.com](https://gitlab.com/api/v4/projects/OpenMW%2Fopenmw/) |
-| [OpenRA - Dune 2000](apps.d/openra-dune-2000.yaml) | Open-source remake of Dune 2000 using the OpenRA engine | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
-| [OpenRA - Red Alert](apps.d/openra-red-alert.yaml) | Open-source remake of Command & Conquer: Red Alert | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
-| [OpenRA - Tiberian Dawn](apps.d/openra-tiberian-dawn.yaml) | Open-source remake of Command & Conquer: Tiberian Dawn | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
+| [OpenRA](apps.d/openra.yaml) | Open-source remakes of Red Alert, Tiberian Dawn and Dune 2000 | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) |
 | [OpenRCT2](apps.d/openrct2.yaml) | Open-source reimplementation of RollerCoaster Tycoon 2 | [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) |
 | [OpenTDU](apps.d/opentdu.yaml) | Open-source reimplementation of Test Drive Unlimited (overlay for an existing install) | [opentestdriveunlimited/OpenTestDriveUnlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) |
 | [OpenTTD](apps.d/openttd.yaml) | Open-source reimplementation of Transport Tycoon Deluxe | [cdn.openttd.org](https://cdn.openttd.org/openttd-nightlies/latest.yaml) |

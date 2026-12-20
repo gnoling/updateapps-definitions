@@ -1,0 +1,33 @@
+name: OpenRA
+description: 'Open-source remakes of Red Alert, Tiberian Dawn and Dune 2000'
+category: ports
+notes: |
+  Built from source on bleed: releases and playtests come months apart. One build gives
+  all three mods (it replaces the three AppImage definitions). make install publishes a
+  self-contained .NET build (the SDK needs the TargetFramework in Directory.Build.props,
+  net10.0 now); install-linux-shortcuts writes bin/openra-<mod> wrappers, icons and
+  .desktop files, staged with DESTDIR so they point at the dest. VERSION (the commit) is
+  unset for make install: make exports it and MSBuild takes it as the assembly version. A
+  bleed build only joins servers and plays replays of the same commit. Settings and content
+  stay in ~/.openra (or ~/.config/openra), shared with the AppImages.
+desktop: false
+setup: |
+  Needs no game files of your own: each mod offers to download what it needs on the first
+  start. Start a mod with bin/openra-ra, bin/openra-cnc or bin/openra-d2k.
+source:
+  type: git
+  url: https://github.com/OpenRA/OpenRA
+  branch: bleed
+install:
+  type: build
+  dest: ${APPDIR}/OpenRA
+  steps:
+    - rm -rf inst stage
+    - make version VERSION="git-$(git rev-parse --short HEAD)"
+    - env -u VERSION make install gameinstalldir="$SRC/inst"
+    - env -u VERSION make install-linux-shortcuts DESTDIR="$SRC/stage" gameinstalldir="$DEST" bindir="$DEST/bin" datadir="$DEST/share"
+    - cp -r "stage$DEST/." inst/
+  artifacts: ['inst/*']
+  needs:
+    commands: [make, dotnet, curl, python3]
+    apt: [make, dotnet-sdk-10.0, curl, python3]
