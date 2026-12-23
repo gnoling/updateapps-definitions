@@ -1,0 +1,21 @@
+name: Geartowns
+description: Fujitsu FM Towns and FM Towns Marty emulator
+category: emulators
+notes: |
+  CI builds of the default branch. The ubuntu24.04 artifact: the 26.04 one needs glibc 2.43.
+setup: |
+  Needs FM Towns firmware: a folder of ROM sets, each in its own subfolder or non-merged MAME
+  zip (fmtowns, fmtownsux, fmtownshr, fmtownsftv, fmtmarty). Choose it in Emulator >
+  Firmware... as the Default Folder. The Model 1/2 set alone (FMT_SYS.ROM, FMT_DOS.ROM,
+  FMT_FNT.ROM, FMT_DIC.ROM) is enough to start.
+source:
+  type: github-actions
+  repo: drhelius/Geartowns
+  workflow: Build and Release
+  branch: main
+  event: push
+  artifact_regex: '-desktop-ubuntu24\.04-x64$'
+install:
+  type: extract
+  dest: ${APPDIR}/geartowns
+  executables: [geartowns]

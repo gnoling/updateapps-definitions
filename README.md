@@ -17,7 +17,7 @@ writes outside your apps directories.
 
 ## Definitions
 
-152 definitions. *(disabled)* marks ones that stay off even for a repository that enables
+153 definitions. *(disabled)* marks ones that stay off even for a repository that enables
 everything by default (upstream archived or moved); their `notes:` say why.
 
 ### Emulators
@@ -52,6 +52,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Geargrafx](apps.d/geargrafx.yaml) | NEC PC Engine / TurboGrafx-16 / SuperGrafx emulator | [drhelius/Geargrafx](https://github.com/drhelius/Geargrafx) |
 | [Gearlynx](apps.d/gearlynx.yaml) | Atari Lynx emulator | [drhelius/Gearlynx](https://github.com/drhelius/Gearlynx) |
 | [Gearsystem](apps.d/gearsystem.yaml) | Sega Master System, Game Gear, and SG-1000 emulator | [drhelius/Gearsystem](https://github.com/drhelius/Gearsystem) |
+| [Geartowns](apps.d/geartowns.yaml) | Fujitsu FM Towns and FM Towns Marty emulator | [drhelius/Geartowns](https://github.com/drhelius/Geartowns) |
 | [gopher64](apps.d/gopher64.yaml) | Nintendo 64 emulator written in Rust | [gopher64/gopher64](https://github.com/gopher64/gopher64) |
 | [Hades](apps.d/hades.yaml) | Highly accurate Game Boy Advance emulator | [hades-emu/Hades](https://github.com/hades-emu/Hades) |
 | [Hypseus Singe](apps.d/hypseus.yaml) | Multiple Arcade Laserdisc Emulator (Dragon's Lair, Space Ace, Singe games) | [DirtBagXon/hypseus-singe](https://github.com/DirtBagXon/hypseus-singe) |
