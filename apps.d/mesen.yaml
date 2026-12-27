@@ -11,7 +11,7 @@ setup: |
 source:
   type: github-actions
   repo: nesdev-org/MesenCE
-  workflow: Build Mesen
+  workflow: Linux build
   branch: master
   event: push
   artifact: 'Mesen (Linux x64 - AppImage)'
