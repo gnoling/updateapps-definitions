@@ -106,6 +106,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [DevilutionX (Diablo)](apps.d/devilutionx.yaml) | Open-source reimplementation of Diablo 1 and Hellfire | [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) |
 | [Dinosaur Planet: Recompiled](apps.d/dinosaurplanetrecompiled.yaml) | PC port of the unreleased N64 game Dinosaur Planet | [DinosaurPlanetRecomp/dino-recomp](https://github.com/DinosaurPlanetRecomp/dino-recomp) |
 | [Donkey Kong 64: Recompiled](apps.d/dk64recompiled.yaml) | PC port of Donkey Kong 64 via N64 static recompilation | [Rainchus/Donkey-Kong-64-Recompiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) |
+| [Dreambound](apps.d/dreambound.yaml) | PC port of Kirby's Return to Dream Land via Wii recompilation | [ExpansionPak/Dreambound](https://github.com/ExpansionPak/Dreambound) |
 | [DREAMM](apps.d/dreamm.yaml) | DOS Retro-Engine Emulator for Aaron Giles' Multi-Media games (LucasArts adventure runtime) | Lua, [dreamm.aarongiles.com](https://dreamm.aarongiles.com/beta/) |
 | [DSDA-Doom](apps.d/dsda-doom.yaml) | Doom source port focused on speedrunning, demos, and accurate replays | [dsda-org/dsda-doom](https://github.com/dsda-org/dsda-doom) |
 | [Duke Nukem: Zero Hour Recompiled](apps.d/dnzh.yaml) | PC port of Duke Nukem: Zero Hour via N64 static recompilation | [dnzh-overclocked.com](https://dnzh-overclocked.com/) |
@@ -117,7 +118,6 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Heroes of Might and Magic II (fheroes2)](apps.d/fheroes2.yaml) | Open-source reimplementation of Heroes of Might and Magic II | [ihhub/fheroes2](https://github.com/ihhub/fheroes2) |
 | [Ironwail](apps.d/ironwail.yaml) | High-performance Quake source port for modern hardware and large maps | [andrei-drexler/ironwail](https://github.com/andrei-drexler/ironwail) |
 | [Kameo: Elements of Power (RePowered)](apps.d/kameo.yaml) | PC port of the Xbox 360 game Kameo: Elements of Power (vanilla build - the TU build renders black) | [MaxDeadBear/KameoRePowered](https://github.com/MaxDeadBear/KameoRePowered) |
-| [Kirby's Return to Dream Land: Recompiled](apps.d/kirbywiirecomp.yaml) | PC port of Kirby's Return to Dream Land via Wii recompilation (ModernGekko) | [ExpansionPak/ModernGekko](https://github.com/ExpansionPak/ModernGekko) |
 | [Lighthouse (Banjo-Kazooie)](apps.d/lighthouse.yaml) | Harbour Masters native PC port of Banjo-Kazooie | [HarbourMasters/Lighthouse](https://github.com/HarbourMasters/Lighthouse) |
 | [Lost Odyssey Recomp](apps.d/lostodysseyrecomp.yaml) | Experimental native PC port of Lost Odyssey using static recompilation | [freefrank/LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp) |
 | [Marathon Recompiled](apps.d/marathonrecomp.yaml) | PC port of the Xbox 360 Sonic the Hedgehog (2006) via static recompilation | [sonicnext-dev/MarathonRecomp](https://github.com/sonicnext-dev/MarathonRecomp) |

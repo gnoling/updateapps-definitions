@@ -1,0 +1,25 @@
+name: Dreambound
+description: PC port of Kirby's Return to Dream Land via Wii recompilation
+category: ports
+homepage: https://expansionpak.github.io/dreambound-docs/
+notes: |
+  Formerly KirbyWiiRecomp, released from ExpansionPak/ModernGekko. Follows the newest
+  build, nightlies included. The launcher has its own updater and update channel too.
+  Settings, saves and mods stay in the install folder (UserData, mods), which an update
+  leaves alone. Needs a processor with AVX2.
+desktop:
+  generic_name: Kirby Wii Port
+  keywords: [kirby, wii, recomp, recompiled, dreambound, port]
+setup: |
+  Needs your own Kirby's Return to Dream Land disc image, the US version (SUKE01): ISO,
+  WBFS, RVZ, WIA, CISO or GCZ, or an extracted disc folder. The launcher's first run asks
+  where to install (choose the folder it's already in) and for the disc, then extracts it.
+source:
+  type: github-release
+  repo: ExpansionPak/Dreambound
+asset: 'Dreambound-linux-x64.zip'
+install:
+  type: extract
+  dest: ${APPDIR}/Dreambound
+  strip: 1
+  executables: [Dreambound, bin/KirbyRecomp]
