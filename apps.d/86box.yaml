@@ -1,33 +1,20 @@
 name: 86Box
 description: Emulator of classic IBM PC compatibles and DOS-era hardware
 category: tools
+homepage: https://86box.net
 notes: |
-  Built from source: since December 2026 the CI AppImages are built on Ubuntu 26.04 and
-  need glibc 2.43. Same settings as the CI's Qt 6 "Dev" build, but with SDL2: SDL3 isn't
-  packaged for Ubuntu 24.04, and the SDL2 option is upstream's own. The
-  CMAKE_POLICY_VERSION_MINIMUM lets CMake 4 read 24.04's OpenAL config file.
-  The binary looks for roms/ beside itself, as the AppImage did.
+  The AppImage from 86Box's own Jenkins (the builds listed at 86box.net/builds), one per
+  push to master; the version is the Jenkins build number. It is built on Debian 13 and
+  bundles its glibc, so it runs on older systems.
+  It sits in its own folder because it looks for roms/ beside itself.
 setup: |
   Needs the 86Box ROM set in ${APPDIR}/86Box/roms: enable the 86box-roms definition, which
   keeps it current.
 source:
-  type: git
-  url: https://github.com/86Box/86Box
-  branch: master
+  type: json
+  url: https://ci.86box.net/job/86Box/lastSuccessfulBuild/api/json?tree=number
+  version: '.number | tostring'
+  url_jq: '"https://ci.86box.net/job/86Box/" + (.number | tostring) + "/artifact/Linux%20-%20x64%20(64-bit)/86Box-Linux-x86_64-b" + (.number | tostring) + ".AppImage"'
 install:
-  type: build
-  dest: ${APPDIR}/86Box
-  steps:
-    - cmake -S . -B build --preset development -D QT=ON -D USE_QT6=ON -D SDL2=ON -D CMAKE_POLICY_VERSION_MINIMUM=3.5
-    - cmake --build build -j ${JOBS}
-  artifacts: [build/src/86Box]
-  needs:
-    commands: [cmake, ninja, c++]
-    pkg-config: [Qt6Widgets, sdl2, slirp, rtmidi, libserialport, fluidsynth, openal, sndfile,
-                 freetype2, libpng, libzstd]
-    apt: [cmake, ninja-build, g++, qt6-base-dev, qt6-base-private-dev, qt6-tools-dev,
-          qt6-tools-dev-tools, qt6-l10n-tools, qt6-translations-l10n, libsdl2-dev,
-          libslirp-dev, librtmidi-dev, libserialport-dev, libfluidsynth-dev, libopenal-dev,
-          libsndfile1-dev, libfreetype-dev, libpng-dev, libzstd-dev, libarchive-dev,
-          libevdev-dev, libxkbcommon-x11-dev, libvulkan-dev, libgles2-mesa-dev,
-          libvdeplug-dev]
+  type: file
+  dest: ${APPDIR}/86Box/86Box.AppImage
