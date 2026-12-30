@@ -10,7 +10,7 @@ source:
   workflow: Linux_x86_64.yml
   branch: master
   event: push
-  artifact: devilutionx-x86_64-linux-gnu.appimage
+  artifact: devilutionx-linux-x86_64.appimage
 install:
   type: extract-one
   member: '*.appimage'
