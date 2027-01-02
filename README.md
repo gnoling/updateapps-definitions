@@ -62,7 +62,7 @@ everything by default (upstream archived or moved); their `notes:` say why.
 | [Mandarine](apps.d/mandarine3ds.yaml) *(disabled)* | Nintendo 3DS emulator (fork of Citra) | [mandarine3ds/mandarine](https://github.com/mandarine3ds/mandarine) |
 | [melonDS](apps.d/melonds.yaml) | A fast and accurate Nintendo DS emulator | [melonDS-emu/melonDS](https://github.com/melonDS-emu/melonDS) |
 | [Mesen](apps.d/mesen.yaml) | High-accuracy multi-system emulator (NES, SNES, Game Boy, GBA, PC Engine, Master System, WonderSwan) | [nesdev-org/MesenCE](https://github.com/nesdev-org/MesenCE) |
-| [mGBA](apps.d/mgba.yaml) | Game Boy Advance Emulator | [s3.amazonaws.com](https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-x64.appimage) |
+| [mGBA](apps.d/mgba.yaml) | Game Boy Advance Emulator | Lua, [f001.backblazeb2.com](https://f001.backblazeb2.com/file/mgba-dl/mGBA-build-latest-appimage-x64.appimage) |
 | [NanoBoyAdvance](apps.d/nanoboyadvance.yaml) *(disabled)* | Cycle-accurate Game Boy Advance emulator | [nba-emu/NanoBoyAdvance](https://github.com/nba-emu/NanoBoyAdvance) |
 | [Obentou](apps.d/obentou.yaml) | NEC PC Engine / TurboGrafx-16 emulator | [yughias/Obentou](https://github.com/yughias/Obentou) |
 | [PCSX2](apps.d/pcsx2.yaml) | Sony PlayStation 2 Emulator | [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) |

@@ -3,10 +3,18 @@ description: Game Boy Advance Emulator
 category: emulators
 homepage: https://mgba.io/
 notes: |
-  One fixed URL whose content is replaced by each nightly build; the ETag is the version.
+  One fixed URL (the nightly link on mgba.io/downloads.html) whose content is replaced by
+  each build. Backblaze sends no ETag or Last-Modified, so the version is the file's SHA-1
+  from its own header. Until 2026-12 the builds were on s3.amazonaws.com/mgba.
 source:
-  type: http-etag
-  url: https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-x64.appimage
+  type: script
+  lua: |
+    local u = "https://f001.backblazeb2.com/file/mgba-dl/mGBA-build-latest-appimage-x64.appimage"
+    local status, h = http.head(u)
+    if status ~= 200 then error("HTTP " .. status) end
+    local v = h["x-bz-content-sha1"] or h["x-bz-upload-timestamp"]
+    if not v then error("no x-bz-content-sha1 header") end
+    return { version = v, display = v:sub(1, 12), url = u }
 install:
   type: file
   dest: ${APPIMAGEDIR}/mGBA.AppImage
